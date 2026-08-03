@@ -1,7 +1,3 @@
----
-title: README
-tags: [Howto]
----
 
 # 📚 Markdown Wiki
 
