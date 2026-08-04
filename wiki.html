@@ -1,6 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="system" style="--content-w: 100%; --sidebar-w: 250px; --header-h: 55px; --radius: 10px; --btn-padding-y: 4px; --btn-padding-x: 8px; --btn-font-size: 0.78rem; --content-pad-y: 10px; --accent: #0969da; --btn-primary-bg: #0969da; --accent-hover: #0550ae; --btn-primary-hover: #0550ae; --btn-bg: #6a6b6c; --btn-hover: #64696d; --title-color: #b2c7e0; --title-font: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif; --title-size: 1.1rem; --sidebar-color: #bac1c9; --sidebar-font: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif; --page-color: #bcbfc2; --page-font: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;">
-<head>
+<html lang="en" data-theme="system" style="--content-w: 100%; --sidebar-w: 250px; --header-h: 55px; --radius: 10px; --btn-padding-y: 4px; --btn-padding-x: 8px; --btn-font-size: 0.78rem; --content-pad-y: 10px; --accent: #2b4d73; --btn-primary-bg: #2b4d73; --accent-hover: #255693; --btn-primary-hover: #255693; --btn-bg: #6a6b6c; --btn-hover: #64696d; --title-color: #cdaa60; --title-font: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif; --title-size: 1.1rem; --sidebar-color: #d3d8de; --sidebar-font: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif; --page-color: #d2dee9; --page-font: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;"><head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Markdown Wiki</title>
@@ -123,23 +122,166 @@
     .toolbar-right { display: flex; align-items: center; gap: 8px; }
     .content-scroll { flex: 1; overflow-y: auto; padding: var(--content-pad-y) 48px; max-width: var(--content-w); width: 100%; margin: 0 auto; }
     
-    /* Markdown Display Styling */
-    .markdown-body h1 { border-bottom: 1px solid var(--border); padding-bottom: 0.3em; margin-bottom: 16px; font-size: 2em; color: var(--title-color); }
-    .markdown-body h2 { border-bottom: 1px solid var(--border); padding-bottom: 0.3em; margin: 24px 0 16px; font-size: 1.5em; color: var(--title-color); }
-    .markdown-body h3 { margin: 20px 0 12px; font-size: 1.25em; color: var(--title-color); }
-    .markdown-body p, .markdown-body ul, .markdown-body ol { margin-bottom: 16px; line-height: 1.6; }
-    .markdown-body ul, .markdown-body ol { padding-left: 2em; }
-    .markdown-body li.task-list-item { list-style: none; margin-left: -1.5em; }
-    .markdown-body input[type="checkbox"] { margin-right: 8px; cursor: pointer; }
-    .markdown-body blockquote { padding: 0 1em; color: var(--muted); border-left: 0.25em solid var(--border); margin-bottom: 16px; }
-    .markdown-body code { font-family: var(--font-mono); background: var(--code-bg); padding: 0.2em 0.4em; border-radius: 4px; font-size: 85%; }
-    .markdown-body pre { background: var(--code-bg); padding: 16px; border-radius: var(--radius); overflow-x: auto; margin-bottom: 16px; border: 1px solid var(--border); }
-    .markdown-body pre code { background: transparent; padding: 0; font-size: 90%; }
-    .markdown-body table { border-collapse: collapse; width: 100%; margin-bottom: 16px; display: block; overflow-x: auto; }
-    .markdown-body table th, .markdown-body table td { border: 1px solid var(--border); padding: 8px 12px; text-align: left; }
-    .markdown-body table th { background: var(--muted-bg); }
-    .markdown-body a { color: var(--accent); text-decoration: none; }
-    .markdown-body a:hover { text-decoration: underline; }
+    /* =========================================================================
+       GitHub-Flavored Markdown (GFM) Display Styling
+       ========================================================================= */
+    .markdown-body {
+      font-family: var(--page-font, -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif);
+      font-size: 16px;
+      line-height: 1.5;
+      word-wrap: break-word;
+      color: var(--page-color, var(--fg));
+    }
+    .markdown-body h1, .markdown-body h2, .markdown-body h3,
+    .markdown-body h4, .markdown-body h5, .markdown-body h6 {
+      margin-top: 24px;
+      margin-bottom: 16px;
+      font-weight: 600;
+      line-height: 1.25;
+      color: var(--page-color, var(--title-color));
+      font-family: var(--page-font, var(--font));
+    }
+    .markdown-body h1 {
+      font-size: 2em;
+      padding-bottom: 0.3em;
+      border-bottom: 1px solid var(--border);
+    }
+    .markdown-body h2 {
+      font-size: 1.5em;
+      padding-bottom: 0.3em;
+      border-bottom: 1px solid var(--border);
+    }
+    .markdown-body h3 {
+      font-size: 1.25em;
+    }
+    .markdown-body h4 {
+      font-size: 1em;
+    }
+    .markdown-body h5 {
+      font-size: 0.875em;
+    }
+    .markdown-body h6 {
+      font-size: 0.85em;
+      color: var(--muted);
+    }
+    .markdown-body p {
+      margin-top: 0;
+      margin-bottom: 16px;
+    }
+    .markdown-body blockquote {
+      margin: 0 0 16px 0;
+      padding: 0 1em;
+      color: var(--muted);
+      border-left: 0.25em solid var(--border);
+    }
+    .markdown-body hr {
+      height: 0.25em;
+      padding: 0;
+      margin: 24px 0;
+      background-color: var(--border);
+      border: 0;
+    }
+    /* Authentic GitHub List Spacing & Alignments */
+    .markdown-body ul, .markdown-body ol {
+      margin-top: 0;
+      margin-bottom: 16px;
+      padding-left: 2em;
+    }
+    .markdown-body ul.contains-task-list {
+      list-style-type: none;
+      padding-left: 0;
+    }
+    .markdown-body ul ul, .markdown-body ul ol,
+    .markdown-body ol ol, .markdown-body ol ul {
+      margin-top: 0;
+      margin-bottom: 0;
+    }
+    .markdown-body li {
+      word-wrap: break-all;
+    }
+    .markdown-body li > p {
+      margin-top: 16px;
+    }
+    .markdown-body li + li {
+      margin-top: 0.25em;
+    }
+    .markdown-body li.task-list-item {
+      list-style-type: none;
+    }
+    .markdown-body ul.contains-task-list > li.task-list-item {
+      position: relative;
+    }
+    .markdown-body input[type="checkbox"] {
+      margin: 0 0.2em 0.25em -1.4em;
+      vertical-align: middle;
+      cursor: pointer;
+    }
+    .markdown-body ul.contains-task-list input[type="checkbox"] {
+      margin: 0 0.5em 0.25em 0;
+    }
+    .markdown-body code {
+      padding: 0.2em 0.4em;
+      margin: 0;
+      font-size: 85%;
+      white-space: break-spaces;
+      background-color: var(--code-bg);
+      border-radius: 6px;
+      font-family: var(--font-mono);
+    }
+    .markdown-body pre {
+      margin-top: 0;
+      margin-bottom: 16px;
+      padding: 16px;
+      overflow: auto;
+      font-size: 85%;
+      line-height: 1.45;
+      background-color: var(--code-bg);
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+    }
+    .markdown-body pre code {
+      display: inline;
+      padding: 0;
+      margin: 0;
+      overflow: visible;
+      line-height: inherit;
+      word-wrap: normal;
+      background-color: transparent;
+      border: 0;
+      font-size: 100%;
+    }
+    .markdown-body table {
+      border-spacing: 0;
+      border-collapse: collapse;
+      display: block;
+      width: max-content;
+      max-width: 100%;
+      overflow: auto;
+      margin-top: 0;
+      margin-bottom: 16px;
+    }
+    .markdown-body table tr {
+      background-color: var(--bg);
+      border-top: 1px solid var(--border);
+    }
+    .markdown-body table tr:nth-child(2n) {
+      background-color: var(--muted-bg);
+    }
+    .markdown-body table th, .markdown-body table td {
+      padding: 6px 13px;
+      border: 1px solid var(--border);
+    }
+    .markdown-body table th {
+      font-weight: 600;
+      background-color: var(--muted-bg);
+    }
+    .markdown-body a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    .markdown-body a:hover {
+      text-decoration: underline;
+    }
     .page-meta-tags { display: flex; gap: 6px; margin-bottom: 24px; }
     
     /* Editor Mode */
@@ -194,8 +336,6 @@
     .update-status.warning { border-color: var(--danger); }
     .sidebar-hidden aside { display: none !important; }
     .sidebar-hidden .app-main main { width: 100%; }
-    .markdown-body { font-family: var(--page-font, var(--font)); color: var(--page-color, var(--fg)); }
-    .markdown-body h1, .markdown-body h2, .markdown-body h3, .markdown-body h4, .markdown-body h5, .markdown-body h6 { color: var(--page-color, var(--title-color)); font-family: var(--page-font, var(--font)); }
     #wiki-header-title { color: var(--title-color); font-family: var(--title-font, var(--font)); font-size: var(--title-size, 1.1rem); }
     aside, aside .nav-item, aside .sidebar-tags, aside .sidebar-header { font-family: var(--sidebar-font, var(--font)); color: var(--sidebar-color, var(--fg)); }
     aside .nav-item { color: var(--sidebar-color, var(--fg)); }
@@ -247,7 +387,7 @@
       <ul class="nav-list" id="nav-list"><li class="nav-item active">README</li></ul>
       <div class="sidebar-tags">
         <h4 data-i18n="filterByTag">Filter by Tag</h4>
-        <div class="tags-cloud" id="sidebar-tags"><span class="badge active">#Howto</span></div>
+        <div class="tags-cloud" id="sidebar-tags"><span class="badge ">#Howto</span></div>
       </div>
     </aside>
 
@@ -257,7 +397,7 @@
       <div id="view-mode-container" style="display: flex; flex-direction: column; flex: 1 1 0%; overflow: hidden;">
         <div class="toolbar">
           <div class="toolbar-left">
-            <span id="page-last-updated" style="font-size: 0.8rem; color: var(--muted);">Last modified: 8/3/2026, 2:56:19 PM</span>
+            <span id="page-last-updated" style="font-size: 0.8rem; color: var(--muted);">Last modified: 8/3/2026, 9:08:03 PM</span>
           </div>
           <div class="toolbar-right">
             <button class="btn" id="btn-edit-page" data-i18n="editPage">Edit Page</button>
@@ -290,7 +430,7 @@
               </select>
             </div>
             <div class="setting-field">
-              <label for="setting-theme" data-i18n="themeMode">Theme Mode</label>
+              <label for="setting-theme" data-i18n="themeMode">themeMode</label>
               <select id="setting-theme">
                 <option value="system">System</option>
                 <option value="light">Light</option>
@@ -425,7 +565,7 @@
               <input id="setting-current-version" type="text" readonly="">
             </div>
           </div>
-          <div id="update-status" class="update-status warning" data-i18n="updateNotChecked">Update check not performed yet.</div>
+          <div id="update-status" class="update-status success" data-i18n="updateNotChecked">Update check not performed yet.</div>
           <div class="settings-actions">
             <button class="btn" id="btn-check-update" data-i18n="checkForUpdates">Check for Updates</button>
           </div>
@@ -451,7 +591,7 @@
           <input type="text" id="editor-title" class="editor-title-input" placeholder="Page Title" data-i18n-placeholder="pageTitle">
           <input type="text" id="editor-tags" class="editor-tags-input" placeholder="tags, comma, separated" data-i18n-placeholder="tagsPlaceholder">
         </div>
-        <div id="editor-tabs" class="editor-tabs" style="display: none;">
+        <div id="editor-tabs" class="editor-tabs" style="display: flex;">
           <button type="button" class="editor-tab active" data-editor-tab="markdown" data-i18n="editorMarkdownTab">Markdown</button>
           <button type="button" class="editor-tab" data-editor-tab="preview" data-i18n="editorPreviewTab">Preview</button>
         </div>
@@ -474,8 +614,8 @@
   <!-- Footer Status Bar -->
   <footer>
     <div class="status-left">
-      <span class="status-badge ok" id="storage-status-text">Storage: Canonical HTML In-Sync ✓</span>
-      <span id="autosave-status">Canonical rev: #38</span>
+      <span class="status-badge unsaved" id="storage-status-text">Storage: Unsaved to HTML (Recovery Saved) ●</span>
+      <span id="autosave-status">Canonical rev: #1</span>
     </div>
     <div>
       <span style="color: var(--muted);" data-i18n="version">Single-File Portable Wiki v1.0.0</span>
@@ -528,7 +668,7 @@
 {
   "schemaVersion": 4,
   "wikiId": "f81d4fae-7dec-11d0-a765-00a0c91e6bf6",
-  "revision": 39,
+  "revision": 1,
   "settings": {
     "language": "en",
     "theme": "system",
@@ -538,15 +678,15 @@
     "headerHeight": 55,
     "buttonSize": "small",
     "radius": 10,
-    "titleColor": "#b2c7e0",
+    "titleColor": "#cdaa60",
     "titleFont": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
     "titleSize": 1.1,
-    "sidebarColor": "#bac1c9",
+    "sidebarColor": "#d3d8de",
     "sidebarFont": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
-    "pageColor": "#bcbfc2",
+    "pageColor": "#d2dee9",
     "pageFont": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
-    "colorAccent": "#0969da",
-    "colorAccentHover": "#0550ae",
+    "colorAccent": "#2b4d73",
+    "colorAccentHover": "#255693",
     "colorBtnBg": "#6a6b6c",
     "colorBtnHover": "#64696d",
     "sidebarVisible": true,
@@ -560,7 +700,7 @@
   "wiki": {
     "title": "Markdown Wiki",
     "created": "2026-08-03T10:00:00Z",
-    "modified": "2026-08-03T19:08:03.582Z"
+    "modified": "2026-08-04T09:35:47.234Z"
   },
   "pages": [
     {
@@ -625,16 +765,67 @@
         html = html.replace(/^## (.*$)/gim, '<h2>$1</h2>');
         html = html.replace(/^# (.*$)/gim, '<h1>$1</h1>');
         html = html.replace(/^\> (.*$)/gim, '<blockquote>$1</blockquote>');
-        html = html.replace(/^- \[([ xX])\] (.*$)/gim, (_, checked, text) => {
-          const isChecked = checked.toLowerCase() === 'x' ? 'checked' : '';
-          return `<li class="task-list-item"><input type="checkbox" ${isChecked} disabled> ${text}</li>`;
-        });
-        html = html.replace(/^[*-] (?!\[[ xX]\])(.*$)/gim, '<li>$1</li>');
+        html = html.replace(/^---+$/gm, '<hr>');
+
+        // GitHub Markdown List Parser (groups lists into <ul>/<ol> and handles nested indentations)
+        function parseLists(text) {
+          const lines = text.split('\n');
+          let result = [];
+          let listStack = [];
+
+          for (let i = 0; i < lines.length; i++) {
+            const line = lines[i];
+            const ulMatch = line.match(/^([ \t]*)[*-][ \t]+(\[[ xX]\][ \t]+)?(.*)$/);
+            const olMatch = line.match(/^([ \t]*)\d+\.[ \t]+(.*)$/);
+
+            if (ulMatch || olMatch) {
+              const indent = (ulMatch ? ulMatch[1] : olMatch[1]).length;
+              const isTask = ulMatch && !!ulMatch[2];
+              const type = ulMatch ? (isTask ? 'ul-task' : 'ul') : 'ol';
+              const content = ulMatch ? ulMatch[3] : olMatch[2];
+
+              while (listStack.length > 0 && listStack[listStack.length - 1].indent > indent) {
+                const top = listStack.pop();
+                result.push(top.type === 'ol' ? '</ol>' : '</ul>');
+              }
+
+              if (listStack.length === 0 || listStack[listStack.length - 1].indent < indent || listStack[listStack.length - 1].type !== type) {
+                if (listStack.length > 0 && listStack[listStack.length - 1].indent === indent && listStack[listStack.length - 1].type !== type) {
+                  const top = listStack.pop();
+                  result.push(top.type === 'ol' ? '</ol>' : '</ul>');
+                }
+                listStack.push({ indent, type });
+                const ulClass = isTask ? ' class="contains-task-list"' : '';
+                result.push(type === 'ol' ? '<ol>' : `<ul${ulClass}>`);
+              }
+
+              if (isTask) {
+                const checked = ulMatch[2].toLowerCase().includes('x') ? 'checked' : '';
+                result.push(`<li class="task-list-item"><input type="checkbox" ${checked} disabled> ${content}</li>`);
+              } else {
+                result.push(`<li>${content}</li>`);
+              }
+            } else {
+              while (listStack.length > 0) {
+                const top = listStack.pop();
+                result.push(top.type === 'ol' ? '</ol>' : '</ul>');
+              }
+              result.push(line);
+            }
+          }
+          while (listStack.length > 0) {
+            const top = listStack.pop();
+            result.push(top.type === 'ol' ? '</ol>' : '</ul>');
+          }
+          return result.join('\n');
+        }
+
+        html = parseLists(html);
         html = html.replace(/\[\[([a-zA-Z0-9_-]+)\]\]/g, `<a href="#$1" class="internal-link">$1</a>`);
         html = html.replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>');
         html = html.replace(/\*([^*]+)\*/g, '<em>$1</em>');
         html = html.split(/\n{2,}/).map(block => {
-          if (/^<(h[1-6]|pre|table|ul|ol|blockquote|li)/i.test(block.trim())) return block;
+          if (/^<(h[1-6]|pre|table|ul|ol|blockquote|li|hr)/i.test(block.trim())) return block;
           return `<p>${block.trim()}</p>`;
         }).join('\n');
         return html;
@@ -1007,10 +1198,10 @@
         const page = getPageById(pageId);
         if (!page) return;
         let currentIndex = 0;
-        page.content = page.content.replace(/^- \[([ xX])\] /gm, (match) => {
+        page.content = page.content.replace(/^[ \t]*- \[([ xX])\] /gm, (match) => {
           if (currentIndex === checkboxIndex) {
             currentIndex++;
-            return isChecked ? '- [x] ' : '- [ ] ';
+            return isChecked ? match.replace(/\[([ xX])\]/, '[x]') : match.replace(/\[([ xX])\]/, '[ ]');
           }
           currentIndex++;
           return match;
@@ -1102,9 +1293,6 @@
       }
 
       function generateCanonicalHTMLString() {
-        // IMPORTANT: The embedded JSON is the canonical source of truth.
-        // Clone the live document so the current application state and UI are preserved,
-        // then replace only the canonical data block with the current in-memory wikiData.
         const clone = document.documentElement.cloneNode(true);
         clone.querySelectorAll('.modal-overlay').forEach(m => m.classList.remove('active'));
         clone.querySelectorAll('.editor-tab').forEach((el, i) => el.classList.toggle('active', i === 0));
@@ -1562,25 +1750,63 @@
 
         document.getElementById('search-input').oninput = renderSidebar;
         document.getElementById('sort-select').onchange = renderSidebar;
-        document.getElementById('btn-theme-toggle').onclick = openSettingsPage;
-        document.getElementById('btn-settings-cancel').onclick = cancelSettings;
-        document.getElementById('btn-settings-save').onclick = saveSettings;
+        document.getElementById('btn-theme-toggle').onclick = () => {
+          window.location.hash = 'settings';
+          openSettingsPage();
+        };
+        document.getElementById('btn-export-menu').onclick = () => {
+          document.getElementById('modal-export-menu').classList.add('active');
+        };
+        document.getElementById('btn-close-export-modal').onclick = () => {
+          document.getElementById('modal-export-menu').classList.remove('active');
+        };
+        document.getElementById('btn-action-save-canonical').onclick = () => saveCanonicalHTMLToFile();
+        document.getElementById('btn-action-save-as-handle').onclick = () => saveAsFileHandle();
+        document.getElementById('btn-action-export-json').onclick = () => exportJSONBackup();
+        document.getElementById('btn-action-export-md').onclick = () => exportMarkdownBundle();
+        document.getElementById('file-import-input').onchange = (e) => {
+          if (e.target.files && e.target.files.length > 0) {
+            handleFileImports(e.target.files);
+            document.getElementById('modal-export-menu').classList.remove('active');
+          }
+        };
 
-        ['setting-wiki-title','setting-theme','setting-language','setting-startup-page','setting-default-sort','setting-default-tag-filter','setting-sidebar-visible','setting-content-width','setting-content-pad-y','setting-sidebar-width','setting-header-height','setting-button-size','setting-radius','setting-title-color','setting-title-font','setting-title-size','setting-sidebar-color','setting-sidebar-font','setting-page-color','setting-page-font','setting-color-accent','setting-color-accent-hover','setting-color-btn-bg','setting-color-btn-hover','setting-editor-tabs','setting-github-repo'].forEach(id => {
-          const el = document.getElementById(id);
-          if (!el) return;
-          el.addEventListener('input', () => { updateSettingsValueLabels(); if (id !== 'setting-wiki-title') previewSettings(); });
-          el.addEventListener('change', () => { updateSettingsValueLabels(); previewSettings(); });
+        // Settings page buttons
+        document.getElementById('btn-settings-save').onclick = saveSettings;
+        document.getElementById('btn-settings-cancel').onclick = cancelSettings;
+        document.getElementById('btn-check-update').onclick = checkForUpdates;
+
+        // Preview controls on Settings page
+        document.querySelectorAll('#settings-page input, #settings-page select').forEach(el => {
+          el.addEventListener('input', previewSettings);
+          el.addEventListener('change', previewSettings);
         });
 
-        const exportModal = document.getElementById('modal-export-menu');
-        document.getElementById('btn-export-menu').onclick = () => exportModal.classList.add('active');
-        document.getElementById('btn-close-export-modal').onclick = () => exportModal.classList.remove('active');
-        document.getElementById('btn-action-save-canonical').onclick = () => { exportModal.classList.remove('active'); saveCanonicalHTMLToFile(); };
-        document.getElementById('btn-action-save-as-handle').onclick = () => { exportModal.classList.remove('active'); saveAsFileHandle(); };
-        document.getElementById('btn-action-export-json').onclick = () => { exportModal.classList.remove('active'); exportJSONBackup(); };
-        document.getElementById('btn-action-export-md').onclick = () => { exportModal.classList.remove('active'); exportMarkdownBundle(); };
-        document.getElementById('file-import-input').onchange = (e) => { exportModal.classList.remove('active'); handleFileImports(e.target.files); };
+        // Keyboard shortcuts
+        document.addEventListener('keydown', (e) => {
+          if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') {
+            e.preventDefault();
+            const searchInput = document.getElementById('search-input');
+            if (searchInput) searchInput.focus();
+          } else if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'n') {
+            e.preventDefault();
+            createNewPage("New Page");
+          } else if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'e') {
+            e.preventDefault();
+            const page = getPageById(activePageId);
+            if (page) openEditor(page);
+          } else if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 's') {
+            e.preventDefault();
+            if (document.getElementById('editor-container').classList.contains('active')) {
+              saveCurrentEditorPage();
+            } else {
+              saveCanonicalHTMLToFile();
+            }
+          } else if (e.key === 'Escape') {
+            document.querySelectorAll('.modal-overlay').forEach(m => m.classList.remove('active'));
+            document.activeElement.blur();
+          }
+        });
 
         window.addEventListener('hashchange', () => {
           const hash = window.location.hash.replace('#', '');
@@ -1590,29 +1816,10 @@
             openPage(hash);
           }
         });
-
-        window.addEventListener('keydown', (e) => {
-          if ((e.metaKey || e.ctrlKey) && e.key === 'k') {
-            e.preventDefault();
-            document.getElementById('search-input').focus();
-          }
-          if ((e.metaKey || e.ctrlKey) && e.key === 'n') {
-            e.preventDefault();
-            createNewPage("New Page");
-          }
-          if ((e.metaKey || e.ctrlKey) && e.key === 's') {
-            e.preventDefault();
-            if (document.getElementById('editor-container').classList.contains('active')) {
-              saveCurrentEditorPage();
-            }
-            saveCanonicalHTMLToFile();
-          }
-        });
       }
 
       window.addEventListener('DOMContentLoaded', bootWiki);
     })();
   </script>
-
 </body>
 </html>
