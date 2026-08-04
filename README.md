@@ -1,4 +1,3 @@
-
 # 📚 Markdown Wiki
 
 > A portable, offline-first, single-file Markdown wiki for your browser. Zero servers, zero databases, zero installation required.
@@ -69,132 +68,252 @@ Every edit is automatically mirrored to `IndexedDB`. If your browser crashes or 
 
 ---
 
+# Universally Supported Programming Languages
 
-## 🌍 LANGUAGES
+This document lists programming languages with the highest compatibility across Markdown renderers (GitHub, GitLab, VS Code, Bitbucket, etc.), followed by syntax examples.
 
-Markdown Wiki supports **Unicode text in Markdown content**. You can write pages in different languages, mix languages on the same page, and use Unicode characters in headings, paragraphs, lists, tables, blockquotes, and other supported Markdown elements.
+## Supported Languages Table
 
-The **wiki interface language** and the **language of your Markdown content** are independent. The interface currently supports **English, Français, Nederlands, and Deutsch**, while Markdown pages can contain text in any Unicode-supported writing system.
+| Language | Identifiers | Category |
+| :--- | :--- | :--- |
+| **Python** | `python`, `py` | Scripting / Data Science |
+| **JavaScript** | `javascript`, `js` | Web Frontend / Node.js |
+| **TypeScript** | `typescript`, `ts` | Web Frontend / Node.js |
+| **Java** | `java` | Enterprise Backend / Android |
+| **C** | `c` | Systems Programming |
+| **C++** | `cpp`, `c++` | Systems / Game Engines |
+| **C#** | `csharp`, `cs`, `c#` | .NET / Unity |
+| **Go** | `go`, `golang` | Cloud / Microservices |
+| **Rust** | `rust` | Systems / Memory Safety |
+| **Ruby** | `ruby`, `rb` | Web Backend (Rails) |
+| **PHP** | `php` | Web Backend |
+| **Swift** | `swift` | iOS / macOS |
+| **Kotlin** | `kotlin`, `kt` | Android / JVM |
+| **HTML** | `html` | Markup |
+| **CSS** | `css` | Styling |
+| **SQL** | `sql` | Database Queries |
+| **Shell/Bash** | `bash`, `sh`, `shell`, `zsh` | Scripting / DevOps |
+| **JSON** | `json` | Data Interchange |
+| **YAML** | `yaml`, `yml` | Configuration |
+| **XML** | `xml` | Markup / Data |
+| **Diff** | `diff`, `patch` | Code Changes |
+| **Markdown** | `markdown`, `md` | Documentation |
+| **Lua** | `lua` | Scripting / Games |
+| **Perl** | `perl`, `pl` | Text Processing |
+| **R** | `r` | Statistics |
+| **Scala** | `scala` | JVM / Big Data |
+| **Haskell** | `haskell`, `hs` | Functional |
+| **Makefile** | `makefile` | Build Automation |
 
-### English
+---
 
-> Welcome to Markdown Wiki. This page demonstrates multilingual Markdown content.
+## Syntax Samples
 
-### Français
+### 1. Python
+```python
+def greet(name: str) -> str:
+    return f"Hello, {name}!"
 
-> Bienvenue dans Markdown Wiki. Cette page démontre la prise en charge du contenu Markdown multilingue.
+print(greet("World"))
+```
 
-### Nederlands
+### 2. JavaScript
+```javascript
+const greet = (name) => `Hello, ${name}!`;
+console.log(greet("World"));
+```
 
-> Welkom bij Markdown Wiki. Deze pagina toont meertalige Markdown-inhoud.
+### 3. TypeScript
+```typescript
+interface User {
+    id: number;
+    name: string;
+}
 
-### Deutsch
+const user: User = { id: 1, name: "Alice" };
+```
 
-> Willkommen bei Markdown Wiki. Diese Seite demonstriert mehrsprachige Markdown-Inhalte.
+### 4. Java
+```java
+public class Main {
+    public static void main(String[] args) {
+        System.out.println("Hello, World!");
+    }
+}
+```
 
-### Español
+### 5. C
+```c
+#include <stdio.h>
 
-> Bienvenido a Markdown Wiki. Esta página demuestra contenido Markdown multilingüe.
+int main() {
+    printf("Hello, World!\n");
+    return 0;
+}
+```
 
-### Italiano
+### 6. C++
+```cpp
+#include <iostream>
 
-> Benvenuto in Markdown Wiki. Questa pagina dimostra contenuti Markdown multilingue.
+int main() {
+    std::cout << "Hello, World!" << std::endl;
+    return 0;
+}
+```
 
-### Português
+### 7. C#
+```csharp
+using System;
 
-> Bem-vindo ao Markdown Wiki. Esta página demonstra conteúdo Markdown multilíngue.
+class Program {
+    static void Main() {
+        Console.WriteLine("Hello, World!");
+    }
+}
+```
 
-### Polski
+### 8. Go
+```go
+package main
+import "fmt"
 
-> Witamy w Markdown Wiki. Ta strona pokazuje wielojęzyczną zawartość Markdown.
+func main() {
+    fmt.Println("Hello, World!")
+}
+```
 
-### Русский
+### 9. Rust
+```rust
+fn main() {
+    println!("Hello, World!");
+}
+```
 
-> Добро пожаловать в Markdown Wiki. Эта страница демонстрирует многоязычное содержимое Markdown.
+### 10. Ruby
+```ruby
+def greet(name)
+  "Hello, #{name}!"
+end
 
-### Ελληνικά
+puts greet("World")
+```
 
-> Καλώς ήρθατε στο Markdown Wiki. Αυτή η σελίδα παρουσιάζει περιεχόμενο Markdown σε πολλές γλώσσες.
+### 11. PHP
+```php
+<?php
+echo "Hello, World!";
+?>
+```
 
-### العربية
+### 12. Swift
+```swift
+print("Hello, World!")
+```
 
-> مرحبًا بك في Markdown Wiki. توضح هذه الصفحة دعم محتوى Markdown متعدد اللغات.
+### 13. Kotlin
+```kotlin
+fun main() {
+    println("Hello, World!")
+}
+```
 
-### עברית
+### 14. HTML
+```html
+<!DOCTYPE html>
+<html>
+  <body>
+    <h1>Hello, World!</h1>
+  </body>
+</html>
+```
 
-> ברוכים הבאים ל-Markdown Wiki. דף זה מדגים תוכן Markdown רב-לשוני.
+### 15. CSS
+```css
+body {
+    background-color: #f0f0f0;
+    font-family: Arial, sans-serif;
+}
+```
 
-### हिन्दी
+### 16. SQL
+```sql
+SELECT * FROM users WHERE active = true;
+```
 
-> Markdown Wiki में आपका स्वागत है। यह पृष्ठ बहुभाषी Markdown सामग्री को प्रदर्शित करता है।
+### 17. Bash
+```bash
+#!/bin/bash
+echo "Hello, World!"
+```
 
-### ไทย
+### 18. JSON
+```json
+{
+  "message": "Hello, World!",
+  "status": "success"
+}
+```
 
-> ยินดีต้อนรับสู่ Markdown Wiki หน้านี้แสดงเนื้อหา Markdown หลายภาษา
+### 19. YAML
+```yaml
+message: Hello, World!
+status: success
+```
 
-### 中文
+### 20. XML
+```xml
+<root>
+  <message>Hello, World!</message>
+</root>
+```
 
-> 欢迎使用 Markdown Wiki。本页面展示多语言 Markdown 内容。
+### 21. Diff
+```diff
+- console.log("Old");
++ console.log("New");
+```
 
-### 日本語
+### 22. Markdown
+```markdown
+# Heading
+**Bold Text**
+```
 
-> Markdown Wikiへようこそ。このページでは、多言語のMarkdownコンテンツを紹介します。
+### 23. Lua
+```lua
+print("Hello, World!")
+```
 
-### 한국어
+### 24. Perl
+```perl
+print "Hello, World!\n";
+```
 
-> Markdown Wiki에 오신 것을 환영합니다. 이 페이지는 다국어 Markdown 콘텐츠를 보여줍니다.
+### 25. R
+```r
+print("Hello, World!")
+```
 
-### Mixed-Language Markdown
+### 26. Scala
+```scala
+object Main extends App {
+  println("Hello, World!")
+}
+```
 
-Markdown content can also mix languages in a single page:
+### 27. Haskell
+```haskell
+main :: IO ()
+main = putStrLn "Hello, World!"
+```
 
-- **English:** Documentation and notes
-- **Français :** Documentation et notes
-- **Nederlands:** Documentatie en notities
-- **Deutsch:** Dokumentation und Notizen
-- **日本語:** ドキュメントとメモ
-- **中文:** 文档和笔记
-- **한국어:** 문서 및 메모
-- **العربية:** الوثائق والملاحظات
-
-### Multilingual Table
-
-| Language | Example |
-| :--- | :--- |
-| English | Hello |
-| Français | Bonjour |
-| Nederlands | Hallo |
-| Deutsch | Hallo |
-| Español | Hola |
-| Italiano | Ciao |
-| Português | Olá |
-| Polski | Cześć |
-| Русский | Привет |
-| Ελληνικά | Γεια σου |
-| العربية | مرحبًا |
-| עברית | שלום |
-| हिन्दी | नमस्ते |
-| ไทย | สวัสดี |
-| 中文 | 你好 |
-| 日本語 | こんにちは |
-| 한국어 | 안녕하세요 |
-
-### Unicode and Markdown
-
-Unicode characters can be used directly in Markdown content, including:
-
-- Latin characters: `é`, `à`, `ç`, `ñ`, `ø`, `ß`
-- Cyrillic: `Привет`
-- Greek: `Καλημέρα`
-- Arabic: `مرحبا`
-- Hebrew: `שלום`
-- Devanagari: `नमस्ते`
-- Thai: `สวัสดี`
-- Chinese: `你好`
-- Japanese: `こんにちは`
-- Korean: `안녕하세요`
-
-This support is intended for **Markdown content**. It does not automatically translate pages or change the wiki interface language.
+### 28. Makefile
+```makefile
+all:
+	echo "Hello, World!"
+```
+   
 
 ---
 ## 🌐 Browser Compatibility Matrix
