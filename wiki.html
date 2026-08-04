@@ -122,9 +122,7 @@
     .toolbar-right { display: flex; align-items: center; gap: 8px; }
     .content-scroll { flex: 1; overflow-y: auto; padding: var(--content-pad-y) 48px; max-width: var(--content-w); width: 100%; margin: 0 auto; }
     
-    /* =========================================================================
-       GitHub-Flavored Markdown (GFM) Display Styling
-       ========================================================================= */
+    /* GitHub-Flavored Markdown Display Styling */
     .markdown-body {
       font-family: var(--page-font, -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif);
       font-size: 16px;
@@ -141,148 +139,62 @@
       color: var(--page-color, var(--title-color));
       font-family: var(--page-font, var(--font));
     }
-    .markdown-body h1 {
-      font-size: 2em;
-      padding-bottom: 0.3em;
-      border-bottom: 1px solid var(--border);
-    }
-    .markdown-body h2 {
-      font-size: 1.5em;
-      padding-bottom: 0.3em;
-      border-bottom: 1px solid var(--border);
-    }
-    .markdown-body h3 {
-      font-size: 1.25em;
-    }
-    .markdown-body h4 {
-      font-size: 1em;
-    }
-    .markdown-body h5 {
-      font-size: 0.875em;
-    }
-    .markdown-body h6 {
-      font-size: 0.85em;
-      color: var(--muted);
-    }
-    .markdown-body p {
-      margin-top: 0;
-      margin-bottom: 16px;
-    }
-    .markdown-body blockquote {
-      margin: 0 0 16px 0;
-      padding: 0 1em;
-      color: var(--muted);
-      border-left: 0.25em solid var(--border);
-    }
-    .markdown-body hr {
-      height: 0.25em;
-      padding: 0;
-      margin: 24px 0;
-      background-color: var(--border);
-      border: 0;
-    }
-    /* Authentic GitHub List Spacing & Alignments */
-    .markdown-body ul, .markdown-body ol {
-      margin-top: 0;
-      margin-bottom: 16px;
-      padding-left: 2em;
-    }
-    .markdown-body ul.contains-task-list {
-      list-style-type: none;
-      padding-left: 0;
-    }
-    .markdown-body ul ul, .markdown-body ul ol,
-    .markdown-body ol ol, .markdown-body ol ul {
-      margin-top: 0;
-      margin-bottom: 0;
-    }
-    .markdown-body li {
-      word-wrap: break-all;
-    }
-    .markdown-body li > p {
-      margin-top: 16px;
-    }
-    .markdown-body li + li {
-      margin-top: 0.25em;
-    }
-    .markdown-body li.task-list-item {
-      list-style-type: none;
-    }
-    .markdown-body ul.contains-task-list > li.task-list-item {
-      position: relative;
-    }
-    .markdown-body input[type="checkbox"] {
-      margin: 0 0.2em 0.25em -1.4em;
-      vertical-align: middle;
-      cursor: pointer;
-    }
-    .markdown-body ul.contains-task-list input[type="checkbox"] {
-      margin: 0 0.5em 0.25em 0;
-    }
-    .markdown-body code {
-      padding: 0.2em 0.4em;
-      margin: 0;
-      font-size: 85%;
-      white-space: break-spaces;
-      background-color: var(--code-bg);
-      border-radius: 6px;
-      font-family: var(--font-mono);
-    }
-    .markdown-body pre {
-      margin-top: 0;
-      margin-bottom: 16px;
-      padding: 16px;
-      overflow: auto;
-      font-size: 85%;
-      line-height: 1.45;
-      background-color: var(--code-bg);
-      border-radius: var(--radius);
-      border: 1px solid var(--border);
-    }
-    .markdown-body pre code {
-      display: inline;
-      padding: 0;
-      margin: 0;
-      overflow: visible;
-      line-height: inherit;
-      word-wrap: normal;
-      background-color: transparent;
-      border: 0;
-      font-size: 100%;
-    }
-    .markdown-body table {
-      border-spacing: 0;
-      border-collapse: collapse;
-      display: block;
-      width: max-content;
-      max-width: 100%;
-      overflow: auto;
-      margin-top: 0;
-      margin-bottom: 16px;
-    }
-    .markdown-body table tr {
-      background-color: var(--bg);
-      border-top: 1px solid var(--border);
-    }
-    .markdown-body table tr:nth-child(2n) {
-      background-color: var(--muted-bg);
-    }
-    .markdown-body table th, .markdown-body table td {
-      padding: 6px 13px;
-      border: 1px solid var(--border);
-    }
-    .markdown-body table th {
-      font-weight: 600;
-      background-color: var(--muted-bg);
-    }
-    .markdown-body a {
-      color: var(--accent);
-      text-decoration: none;
-    }
-    .markdown-body a:hover {
-      text-decoration: underline;
-    }
+    .markdown-body h1 { font-size: 2em; padding-bottom: 0.3em; border-bottom: 1px solid var(--border); }
+    .markdown-body h2 { font-size: 1.5em; padding-bottom: 0.3em; border-bottom: 1px solid var(--border); }
+    .markdown-body h3 { font-size: 1.25em; }
+    .markdown-body h4 { font-size: 1em; }
+    .markdown-body h5 { font-size: 0.875em; }
+    .markdown-body h6 { font-size: 0.85em; color: var(--muted); }
+    .markdown-body p { margin-top: 0; margin-bottom: 16px; }
+    .markdown-body blockquote { margin: 0 0 16px 0; padding: 0 1em; color: var(--muted); border-left: 0.25em solid var(--border); }
+    .markdown-body hr { height: 0.25em; padding: 0; margin: 24px 0; background-color: var(--border); border: 0; }
+    .markdown-body ul, .markdown-body ol { margin-top: 0; margin-bottom: 16px; padding-left: 2em; }
+    .markdown-body ul.contains-task-list { list-style-type: none; padding-left: 0; }
+    .markdown-body ul ul, .markdown-body ul ol, .markdown-body ol ol, .markdown-body ol ul { margin-top: 0; margin-bottom: 0; }
+    .markdown-body li { word-wrap: break-all; }
+    .markdown-body li > p { margin-top: 16px; }
+    .markdown-body li + li { margin-top: 0.25em; }
+    .markdown-body li.task-list-item { list-style-type: none; }
+    .markdown-body ul.contains-task-list > li.task-list-item { position: relative; }
+    .markdown-body input[type="checkbox"] { margin: 0 0.2em 0.25em -1.4em; vertical-align: middle; cursor: pointer; }
+    .markdown-body ul.contains-task-list input[type="checkbox"] { margin: 0 0.5em 0.25em 0; }
+    .markdown-body code { padding: 0.2em 0.4em; margin: 0; font-size: 85%; white-space: break-spaces; background-color: var(--code-bg); border-radius: 6px; font-family: var(--font-mono); }
+    .markdown-body pre { margin-top: 0; margin-bottom: 16px; padding: 16px; overflow: auto; font-size: 85%; line-height: 1.45; background-color: var(--code-bg); border-radius: var(--radius); border: 1px solid var(--border); }
+    .markdown-body pre code { display: inline; padding: 0; margin: 0; overflow: visible; line-height: inherit; word-wrap: normal; background-color: transparent; border: 0; font-size: 100%; }
+    .markdown-body table { border-spacing: 0; border-collapse: collapse; display: block; width: max-content; max-width: 100%; overflow: auto; margin-top: 0; margin-bottom: 16px; }
+    .markdown-body table tr { background-color: var(--bg); border-top: 1px solid var(--border); }
+    .markdown-body table tr:nth-child(2n) { background-color: var(--muted-bg); }
+    .markdown-body table th, .markdown-body table td { padding: 6px 13px; border: 1px solid var(--border); }
+    .markdown-body table th { font-weight: 600; background-color: var(--muted-bg); }
+    .markdown-body a { color: var(--accent); text-decoration: none; }
+    .markdown-body a:hover { text-decoration: underline; }
     .page-meta-tags { display: flex; gap: 6px; margin-bottom: 24px; }
+
+    /* Prism Syntax Highlighting Styling (Auto Light / Dark) */
+    .token.comment, .token.prolog, .token.doctype, .token.cdata { color: var(--muted); font-style: italic; }
+    .token.punctuation { color: var(--fg); opacity: 0.7; }
+    .token.property, .token.tag, .token.boolean, .token.number, .token.constant, .token.symbol, .token.deleted { color: #0550ae; }
+    .token.selector, .token.attr-name, .token.string, .token.char, .token.builtin, .token.inserted { color: #0a3069; }
+    .token.operator, .token.entity, .token.url, .language-css .token.string, .style .token.string { color: #cf222e; }
+    .token.atrule, .token.attr-value, .token.keyword { color: #cf222e; font-weight: 600; }
+    .token.function, .token.class-name { color: #8250df; }
+    .token.regex, .token.important, .token.variable { color: #953800; }
+
+    [data-theme="dark"] .token.property, [data-theme="dark"] .token.tag, [data-theme="dark"] .token.boolean, [data-theme="dark"] .token.number, [data-theme="dark"] .token.constant, [data-theme="dark"] .token.symbol, [data-theme="dark"] .token.deleted { color: #79c0ff; }
+    [data-theme="dark"] .token.selector, [data-theme="dark"] .token.attr-name, [data-theme="dark"] .token.string, [data-theme="dark"] .token.char, [data-theme="dark"] .token.builtin, [data-theme="dark"] .token.inserted { color: #a5d6ff; }
+    [data-theme="dark"] .token.operator, [data-theme="dark"] .token.entity, [data-theme="dark"] .token.url { color: #ff7b72; }
+    [data-theme="dark"] .token.atrule, [data-theme="dark"] .token.attr-value, [data-theme="dark"] .token.keyword { color: #ff7b72; font-weight: 600; }
+    [data-theme="dark"] .token.function, [data-theme="dark"] .token.class-name { color: #d2a8ff; }
+    [data-theme="dark"] .token.regex, [data-theme="dark"] .token.important, [data-theme="dark"] .token.variable { color: #ffa657; }
+
+    @media (prefers-color-scheme: dark) {
+      :root[data-theme="system"] .token.property, :root[data-theme="system"] .token.tag, :root[data-theme="system"] .token.boolean, :root[data-theme="system"] .token.number, :root[data-theme="system"] .token.constant, :root[data-theme="system"] .token.symbol, :root[data-theme="system"] .token.deleted { color: #79c0ff; }
+      :root[data-theme="system"] .token.selector, :root[data-theme="system"] .token.attr-name, :root[data-theme="system"] .token.string, :root[data-theme="system"] .token.char, :root[data-theme="system"] .token.builtin, :root[data-theme="system"] .token.inserted { color: #a5d6ff; }
+      :root[data-theme="system"] .token.operator, :root[data-theme="system"] .token.entity, :root[data-theme="system"] .token.url { color: #ff7b72; }
+      :root[data-theme="system"] .token.atrule, :root[data-theme="system"] .token.attr-value, :root[data-theme="system"] .token.keyword { color: #ff7b72; font-weight: 600; }
+      :root[data-theme="system"] .token.function, :root[data-theme="system"] .token.class-name { color: #d2a8ff; }
+      :root[data-theme="system"] .token.regex, :root[data-theme="system"] .token.important, :root[data-theme="system"] .token.variable { color: #ffa657; }
+    }
     
     /* Editor Mode */
     .editor-container { display: none; flex: 1; flex-direction: column; overflow: hidden; padding: 24px; }
@@ -346,7 +258,6 @@
     .settings-actions { display: flex; justify-content: flex-end; gap: 8px; margin-top: 20px; }
     .settings-preview { padding: 16px; border: 1px dashed var(--border); border-radius: var(--radius); background: var(--muted-bg); }
 
-    /* Responsive rules */
     @media (max-width: 768px) {
       aside { display: none; }
       .editor-split { flex-direction: column; }
@@ -397,7 +308,7 @@
       <div id="view-mode-container" style="display: flex; flex-direction: column; flex: 1 1 0%; overflow: hidden;">
         <div class="toolbar">
           <div class="toolbar-left">
-            <span id="page-last-updated" style="font-size: 0.8rem; color: var(--muted);">Last modified: 8/3/2026, 9:08:03 PM</span>
+            <span id="page-last-updated" style="font-size: 0.8rem; color: var(--muted);">Last modified: 8/4/2026, 2:21:15 PM</span>
           </div>
           <div class="toolbar-right">
             <button class="btn" id="btn-edit-page" data-i18n="editPage">Edit Page</button>
@@ -406,7 +317,176 @@
         </div>
         <div class="content-scroll">
           <div class="page-meta-tags" id="view-page-tags"><span class="badge">#Howto</span></div>
-          <div id="markdown-viewer" class="markdown-body"></div>
+          <div id="markdown-viewer" class="markdown-body"><h1>📚 Markdown Wiki</h1>
+<blockquote>A portable, offline-first, single-file Markdown wiki for your browser. Zero servers, zero databases, zero installation required.</blockquote>
+<p><code>Markdown Wiki</code> is a self-contained knowledge base compiled entirely into one HTML file (<code>wiki.html</code>). Content, tags, custom styling, markdown parsers, and data storage logic travel together inside the file.</p>
+<hr>
+<h2>✨ Core Philosophy &amp; Architecture</h2>
+<p>Most modern note-taking tools rely on heavy backend frameworks, container engines, or subscription services. <strong>Markdown Wiki</strong> is engineered around one core invariant:</p>
+<blockquote><strong>The saved <code>wiki.html</code> file is the canonical, self-contained source of truth.</strong></blockquote>
+<p>Whether copied to a USB thumb drive, synced across cloud folders, or emailed to an air-gapped terminal, opening <code>wiki.html</code> on any device immediately launches an interactive GitHub-Flavored Markdown workspace.</p>
+<hr>
+<h2>🚀 Complete Feature Reference</h2>
+<ul>
+<li><strong>Single-File Portability:</strong> All CSS, JavaScript, icons, HTML templates, and Markdown notes exist inside one file without CDN dependencies.</li>
+<li><strong>GitHub-Flavored Markdown (GFM):</strong> Fully supports task checklists (interactive checkboxes!), syntax-highlighted code fences, tables, blockquotes, and custom internal links using the <code><a href="#page-id" class="internal-link">page-id</a></code> syntax.</li>
+<li><strong>Full-Text Search &amp; Filtering:</strong> Instant filtering across page titles, content bodies, and tags using keyboard shortcuts (<code>Ctrl+K</code> or <code>/</code>).</li>
+<li><strong>Resilient Dual-Layer Persistence:</strong></li>
+<ul>
+<li><strong>Canonical Storage:</strong> Edits are serialized directly into the embedded JSON store inside the HTML DOM.</li>
+<li><strong>Autosave Recovery:</strong> Every keystroke mirrors to browser <code>IndexedDB</code>. If a tab closes without saving, recovery snapshots restore lost work automatically on reboot.</li>
+</ul>
+<li><strong>Universal Backup &amp; Exchange:</strong> Export your knowledge base as a timestamped self-contained <code>.html</code> file, a JSON backup, or individual <code>.md</code> Markdown files.</li>
+<li><strong>Typography &amp; UI Personalization:</strong> Fully custom fonts, layout spacing, corner radii, and color palettes controlled via dropdowns and swatches in the Settings panel.</li>
+<li><strong>Integrated GitHub Update Checker:</strong> Easily track upstream updates against the canonical repository (<code>https://github.com/cyberagency/wiki</code>).</li>
+</ul>
+<hr>
+<h2>📖 Detailed Usage Scenarios</h2>
+<h3>Scenario 1: Offline Field Manual / USB Drive Knowledge Base</h3>
+Keep technical documentation, incident playbooks, and server checklists on an encrypted USB flash drive. Plug the drive into any computer and double-click <code>wiki.html</code> to read or update documentation without network connectivity or installation rights.
+<h3>Scenario 2: Personal Software Documentation &amp; Snippets</h3>
+Maintain project notes, terminal commands, and Arch Linux system setup guides. Use <strong>internal links</strong> (<code><a href="#page-id" class="internal-link">page-id</a></code>) to cross-reference configuration files and organize pages with tags like <code>#Howto</code>, <code>#Config</code>, or <code>#Scripts</code>.
+<h3>Scenario 3: Cloud-Synced Multi-Device Vault</h3>
+Store <code>wiki.html</code> inside a synced directory (Nextcloud, Dropbox, Syncthing, or Google Drive). Edit notes on your desktop browser and save directly back to disk using the <strong>File System Access API</strong>; your synced file updates instantly across all connected devices.
+<hr>
+<h2>💾 Persistence &amp; Storage Guide</h2>
+<h3>1. Chromium Browsers (Chrome, Edge, Brave, Opera)</h3>
+Chromium browsers support the <strong>File System Access API</strong>. Click <strong>💾 Save / Import -&gt; Save As File...</strong> once to link the application to your local <code>wiki.html</code> file. Subsequent <code>Ctrl+S</code> commands write updates <strong>directly back to your disk file</strong> without generating duplicate downloads.
+<h3>2. Firefox &amp; Apple Safari (Universal Fallback)</h3>
+Because Firefox and Safari sandbox <code>file://</code> modification, pressing <code>Ctrl+S</code> (or clicking <strong>Save Canonical HTML</strong>) generates a timestamped <code>.html</code> download containing all your latest pages. Simply replace your old file with the newly downloaded copy.
+<h3>3. Crash Recovery (IndexedDB)</h3>
+Every edit is automatically mirrored to <code>IndexedDB</code>. If your browser crashes or the tab is closed before saving to HTML, the startup engine detects the newer unsaved snapshot and prompts you to restore your changes.
+<hr>
+<h2>⌨️ Keyboard Shortcuts</h2>
+<table><tbody><tr><th>Shortcut</th><th>Action</th></tr><tr><td><code>Ctrl + K</code> / <code>Cmd + K</code></td><td>Focus instant search bar</td></tr><tr><td><code>Ctrl + N</code> / <code>Cmd + N</code></td><td>Create a new wiki page</td></tr><tr><td><code>Ctrl + E</code> / <code>Cmd + E</code></td><td>Edit active page</td></tr><tr><td><code>Ctrl + S</code> / <code>Cmd + S</code></td><td>Save active editor / Save canonical HTML</td></tr><tr><td><code>Escape</code></td><td>Close dialogs / Exit search focus</td></tr></tbody></table>
+<hr>
+<h1>Universally Supported Programming Languages</h1>
+<p>This document lists programming languages with the highest compatibility across Markdown renderers (GitHub, GitLab, VS Code, Bitbucket, etc.), followed by syntax examples.</p>
+<h2>Supported Languages Table</h2>
+<table><tbody><tr><th>Language</th><th>Identifiers</th><th>Category</th></tr><tr><td><strong>Python</strong></td><td><code>python</code>, <code>py</code></td><td>Scripting / Data Science</td></tr><tr><td><strong>JavaScript</strong></td><td><code>javascript</code>, <code>js</code></td><td>Web Frontend / Node.js</td></tr><tr><td><strong>TypeScript</strong></td><td><code>typescript</code>, <code>ts</code></td><td>Web Frontend / Node.js</td></tr><tr><td><strong>Java</strong></td><td><code>java</code></td><td>Enterprise Backend / Android</td></tr><tr><td><strong>C</strong></td><td><code>c</code></td><td>Systems Programming</td></tr><tr><td><strong>C++</strong></td><td><code>cpp</code>, <code>c++</code></td><td>Systems / Game Engines</td></tr><tr><td><strong>C#</strong></td><td><code>csharp</code>, <code>cs</code>, <code>c#</code></td><td>.NET / Unity</td></tr><tr><td><strong>Go</strong></td><td><code>go</code>, <code>golang</code></td><td>Cloud / Microservices</td></tr><tr><td><strong>Rust</strong></td><td><code>rust</code></td><td>Systems / Memory Safety</td></tr><tr><td><strong>Ruby</strong></td><td><code>ruby</code>, <code>rb</code></td><td>Web Backend (Rails)</td></tr><tr><td><strong>PHP</strong></td><td><code>php</code></td><td>Web Backend</td></tr><tr><td><strong>Swift</strong></td><td><code>swift</code></td><td>iOS / macOS</td></tr><tr><td><strong>Kotlin</strong></td><td><code>kotlin</code>, <code>kt</code></td><td>Android / JVM</td></tr><tr><td><strong>HTML</strong></td><td><code>html</code></td><td>Markup</td></tr><tr><td><strong>CSS</strong></td><td><code>css</code></td><td>Styling</td></tr><tr><td><strong>SQL</strong></td><td><code>sql</code></td><td>Database Queries</td></tr><tr><td><strong>Shell/Bash</strong></td><td><code>bash</code>, <code>sh</code>, <code>shell</code>, <code>zsh</code></td><td>Scripting / DevOps</td></tr><tr><td><strong>JSON</strong></td><td><code>json</code></td><td>Data Interchange</td></tr><tr><td><strong>YAML</strong></td><td><code>yaml</code>, <code>yml</code></td><td>Configuration</td></tr><tr><td><strong>XML</strong></td><td><code>xml</code></td><td>Markup / Data</td></tr><tr><td><strong>Diff</strong></td><td><code>diff</code>, <code>patch</code></td><td>Code Changes</td></tr><tr><td><strong>Markdown</strong></td><td><code>markdown</code>, <code>md</code></td><td>Documentation</td></tr><tr><td><strong>Lua</strong></td><td><code>lua</code></td><td>Scripting / Games</td></tr><tr><td><strong>Perl</strong></td><td><code>perl</code>, <code>pl</code></td><td>Text Processing</td></tr><tr><td><strong>R</strong></td><td><code>r</code></td><td>Statistics</td></tr><tr><td><strong>Scala</strong></td><td><code>scala</code></td><td>JVM / Big Data</td></tr><tr><td><strong>Haskell</strong></td><td><code>haskell</code>, <code>hs</code></td><td>Functional</td></tr><tr><td><strong>Makefile</strong></td><td><code>makefile</code></td><td>Build Automation</td></tr></tbody></table>
+<hr>
+<h2>Syntax Samples</h2>
+<h3>1. Python</h3>
+<pre class="language-python"><code class="language-python"><span class="token keyword">def</span> greet<span class="token punctuation">(</span>name<span class="token punctuation">:</span> str<span class="token punctuation">)</span> -&gt; str<span class="token punctuation">:</span>
+    <span class="token keyword">return</span> f<span class="token string">"Hello, {name}!"</span>
+</code><p><code class="language-python"><span class="token keyword">print</span><span class="token punctuation">(</span>greet<span class="token punctuation">(</span><span class="token string">"World"</span><span class="token punctuation">)</span><span class="token punctuation">)</span></code></p></pre><p></p>
+<h3>2. JavaScript</h3>
+<pre class="language-javascript"><code class="language-javascript"><span class="token keyword">const</span> greet <span class="token operator">=</span> <span class="token punctuation">(</span>name<span class="token punctuation">)</span> <span class="token operator">=</span><span class="token operator">&gt;</span> Hello<span class="token punctuation">,</span> $<span class="token punctuation">{</span>name<span class="token punctuation">}</span><span class="token operator">!</span><span class="token punctuation">;</span>
+console<span class="token punctuation">.</span><span class="token function">log</span><span class="token punctuation">(</span><span class="token function">greet</span><span class="token punctuation">(</span><span class="token string">"World"</span><span class="token punctuation">)</span><span class="token punctuation">)</span><span class="token punctuation">;</span></code></pre>
+<h3>3. TypeScript</h3>
+<pre class="language-typescript"><code class="language-typescript">interface User <span class="token punctuation">{</span>
+    id<span class="token punctuation">:</span> number<span class="token punctuation">;</span>
+    name<span class="token punctuation">:</span> string<span class="token punctuation">;</span>
+<span class="token punctuation">}</span>
+</code><p><code class="language-typescript"><span class="token keyword">const</span> user<span class="token punctuation">:</span> User <span class="token operator">=</span> <span class="token punctuation">{</span> id<span class="token punctuation">:</span> <span class="token number">1</span><span class="token punctuation">,</span> name<span class="token punctuation">:</span> <span class="token string">"Alice"</span> <span class="token punctuation">}</span><span class="token punctuation">;</span></code></p></pre><p></p>
+<h3>4. Java</h3>
+<pre class="language-java"><code class="language-java"><span class="token keyword">public</span> <span class="token keyword">class</span> Main <span class="token punctuation">{</span>
+    <span class="token keyword">public</span> <span class="token keyword">static</span> <span class="token keyword">void</span> <span class="token function">main</span><span class="token punctuation">(</span>String<span class="token punctuation">[</span><span class="token punctuation">]</span> args<span class="token punctuation">)</span> <span class="token punctuation">{</span>
+        System<span class="token punctuation">.</span>out<span class="token punctuation">.</span><span class="token function">println</span><span class="token punctuation">(</span><span class="token string">"Hello, World!"</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+    <span class="token punctuation">}</span>
+<span class="token punctuation">}</span></code></pre>
+<h3>5. C</h3>
+<pre class="language-c"><code class="language-c">#include &lt;stdio<span class="token punctuation">.</span>h&gt;
+</code><p><code class="language-c"><span class="token keyword">int</span> <span class="token function">main</span><span class="token punctuation">(</span><span class="token punctuation">)</span> <span class="token punctuation">{</span>
+    <span class="token function">printf</span><span class="token punctuation">(</span><span class="token string">"Hello, World!\n"</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+    <span class="token keyword">return</span> <span class="token number">0</span><span class="token punctuation">;</span>
+<span class="token punctuation">}</span></code></p></pre><p></p>
+<h3>6. C++</h3>
+<pre class="language-cpp"><code class="language-cpp">#include &lt;iostream&gt;
+</code><p><code class="language-cpp"><span class="token keyword">int</span> <span class="token function">main</span><span class="token punctuation">(</span><span class="token punctuation">)</span> <span class="token punctuation">{</span>
+    std<span class="token operator">:</span><span class="token operator">:</span>cout <span class="token operator">&lt;&lt;</span> <span class="token string">"Hello, World!"</span> <span class="token operator">&lt;&lt;</span> std<span class="token operator">:</span><span class="token operator">:</span>endl<span class="token punctuation">;</span>
+    <span class="token keyword">return</span> <span class="token number">0</span><span class="token punctuation">;</span>
+<span class="token punctuation">}</span></code></p></pre><p></p>
+<h3>7. C#</h3>
+<pre class="language-csharp"><code class="language-csharp"><span class="token keyword">using</span> System<span class="token punctuation">;</span>
+</code><p><code class="language-csharp"><span class="token keyword">class</span> Program <span class="token punctuation">{</span>
+    <span class="token keyword">static</span> <span class="token keyword">void</span> <span class="token function">Main</span><span class="token punctuation">(</span><span class="token punctuation">)</span> <span class="token punctuation">{</span>
+        Console<span class="token punctuation">.</span><span class="token function">WriteLine</span><span class="token punctuation">(</span><span class="token string">"Hello, World!"</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+    <span class="token punctuation">}</span>
+<span class="token punctuation">}</span></code></p></pre><p></p>
+<h3>8. Go</h3>
+<pre class="language-go"><code class="language-go">package main
+<span class="token keyword">import</span> <span class="token string">"fmt"</span>
+</code><p><code class="language-go">func <span class="token function">main</span><span class="token punctuation">(</span><span class="token punctuation">)</span> <span class="token punctuation">{</span>
+    fmt<span class="token punctuation">.</span><span class="token function">Println</span><span class="token punctuation">(</span><span class="token string">"Hello, World!"</span><span class="token punctuation">)</span>
+<span class="token punctuation">}</span></code></p></pre><p></p>
+<h3>9. Rust</h3>
+<pre class="language-rust"><code class="language-rust">fn <span class="token function">main</span><span class="token punctuation">(</span><span class="token punctuation">)</span> <span class="token punctuation">{</span>
+    println<span class="token operator">!</span><span class="token punctuation">(</span><span class="token string">"Hello, World!"</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+<span class="token punctuation">}</span></code></pre>
+<h3>10. Ruby</h3>
+<pre class="language-ruby"><code class="language-ruby">def <span class="token function">greet</span><span class="token punctuation">(</span>name<span class="token punctuation">)</span>
+  <span class="token string">"Hello, #{name}!"</span>
+end
+</code><p><code class="language-ruby">puts <span class="token function">greet</span><span class="token punctuation">(</span><span class="token string">"World"</span><span class="token punctuation">)</span></code></p></pre><p></p>
+<h3>11. PHP</h3>
+<pre class="language-php"><code class="language-php"><span class="token operator">&lt;</span><span class="token operator">?</span>php
+echo <span class="token string">"Hello, World!"</span><span class="token punctuation">;</span>
+<span class="token operator">?</span><span class="token operator">&gt;</span></code></pre>
+<h3>12. Swift</h3>
+<pre class="language-swift"><code class="language-swift"><span class="token function">print</span><span class="token punctuation">(</span><span class="token string">"Hello, World!"</span><span class="token punctuation">)</span></code></pre>
+<h3>13. Kotlin</h3>
+<pre class="language-kotlin"><code class="language-kotlin">fun <span class="token function">main</span><span class="token punctuation">(</span><span class="token punctuation">)</span> <span class="token punctuation">{</span>
+    <span class="token function">println</span><span class="token punctuation">(</span><span class="token string">"Hello, World!"</span><span class="token punctuation">)</span>
+<span class="token punctuation">}</span></code></pre>
+<h3>14. HTML</h3>
+<pre class="language-html"><code class="language-html"><span class="token tag"><span class="token tag"><span class="token punctuation">&lt;</span>!DOCTYPE</span> html<span class="token punctuation">&gt;</span></span>
+<span class="token tag"><span class="token tag"><span class="token punctuation">&lt;</span>html</span><span class="token punctuation">&gt;</span></span>
+  <span class="token tag"><span class="token tag"><span class="token punctuation">&lt;</span>body</span><span class="token punctuation">&gt;</span></span>
+    <span class="token tag"><span class="token tag"><span class="token punctuation">&lt;</span>h1</span><span class="token punctuation">&gt;</span></span>Hello, World!<span class="token tag"><span class="token tag"><span class="token punctuation">&lt;/</span>h1</span><span class="token punctuation">&gt;</span></span>
+  <span class="token tag"><span class="token tag"><span class="token punctuation">&lt;/</span>body</span><span class="token punctuation">&gt;</span></span>
+<span class="token tag"><span class="token tag"><span class="token punctuation">&lt;/</span>html</span><span class="token punctuation">&gt;</span></span></code></pre>
+<h3>15. CSS</h3>
+<pre class="language-css"><code class="language-css">body <span class="token punctuation">{</span>
+    <span class="token property">background-color</span><span class="token punctuation">:</span> #f0f0f0<span class="token punctuation">;</span>
+    <span class="token property">font-family</span><span class="token punctuation">:</span> Arial, sans-serif<span class="token punctuation">;</span>
+<span class="token punctuation">}</span></code></pre>
+<h3>16. SQL</h3>
+<pre class="language-sql"><code class="language-sql"><span class="token keyword">SELECT</span> * <span class="token keyword">FROM</span> users <span class="token keyword">WHERE</span> active = true;</code></pre>
+<h3>17. Bash</h3>
+<pre class="language-bash"><code class="language-bash"><span class="token comment">#!/bin/bash</span>
+echo <span class="token string">"Hello, World!"</span></code></pre>
+<h3>18. JSON</h3>
+<pre class="language-json"><code class="language-json"><span class="token punctuation">{</span>
+  <span class="token property">"message"</span><span class="token punctuation">:</span> <span class="token string">"Hello, World!"</span><span class="token punctuation">,</span>
+  <span class="token property">"status"</span><span class="token punctuation">:</span> <span class="token string">"success"</span>
+<span class="token punctuation">}</span></code></pre>
+<h3>19. YAML</h3>
+<pre class="language-yaml"><code class="language-yaml">message<span class="token punctuation">:</span> Hello<span class="token punctuation">,</span> World<span class="token operator">!</span>
+status<span class="token punctuation">:</span> success</code></pre>
+<h3>20. XML</h3>
+<pre class="language-xml"><code class="language-xml"><span class="token tag"><span class="token tag"><span class="token punctuation">&lt;</span>root</span><span class="token punctuation">&gt;</span></span>
+  <span class="token tag"><span class="token tag"><span class="token punctuation">&lt;</span>message</span><span class="token punctuation">&gt;</span></span>Hello, World!<span class="token tag"><span class="token tag"><span class="token punctuation">&lt;/</span>message</span><span class="token punctuation">&gt;</span></span>
+<span class="token tag"><span class="token tag"><span class="token punctuation">&lt;/</span>root</span><span class="token punctuation">&gt;</span></span></code></pre>
+<h3>21. Diff</h3>
+<pre class="language-diff"><code class="language-diff"><span class="token operator">-</span> console<span class="token punctuation">.</span><span class="token function">log</span><span class="token punctuation">(</span><span class="token string">"Old"</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+<span class="token operator">+</span> console<span class="token punctuation">.</span><span class="token function">log</span><span class="token punctuation">(</span><span class="token string">"New"</span><span class="token punctuation">)</span><span class="token punctuation">;</span></code></pre>
+<h3>22. Markdown</h3>
+<pre class="language-markdown"><code class="language-markdown"># Heading
+Bold Text</code></pre>
+<h3>23. Lua</h3>
+<pre class="language-lua"><code class="language-lua"><span class="token function">print</span><span class="token punctuation">(</span><span class="token string">"Hello, World!"</span><span class="token punctuation">)</span></code></pre>
+<h3>24. Perl</h3>
+<pre class="language-perl"><code class="language-perl">print <span class="token string">"Hello, World!\n"</span><span class="token punctuation">;</span></code></pre>
+<h3>25. R</h3>
+<pre class="language-r"><code class="language-r"><span class="token function">print</span><span class="token punctuation">(</span><span class="token string">"Hello, World!"</span><span class="token punctuation">)</span></code></pre>
+<h3>26. Scala</h3>
+<pre class="language-scala"><code class="language-scala">object Main <span class="token keyword">extends</span> App <span class="token punctuation">{</span>
+  <span class="token function">println</span><span class="token punctuation">(</span><span class="token string">"Hello, World!"</span><span class="token punctuation">)</span>
+<span class="token punctuation">}</span></code></pre>
+<h3>27. Haskell</h3>
+<pre class="language-haskell"><code class="language-haskell">main <span class="token punctuation">:</span><span class="token punctuation">:</span> IO <span class="token punctuation">(</span><span class="token punctuation">)</span>
+main <span class="token operator">=</span> putStrLn <span class="token string">"Hello, World!"</span></code></pre>
+<h3>28. Makefile</h3>
+<pre class="language-makefile"><code class="language-makefile">all<span class="token punctuation">:</span>
+	echo <span class="token string">"Hello, World!"</span></code></pre>
+   
+<hr>
+<h2>🌐 Browser Compatibility Matrix</h2>
+<table><tbody><tr><th>Browser</th><th>Direct Save (File System Access API)</th><th>IndexedDB Recovery (<code>file://</code>)</th><th>LocalStorage (<code>file://</code>)</th></tr><tr><td><strong>Google Chrome</strong></td><td>✅ Yes</td><td>✅ Yes (Per file path)</td><td>✅ Yes</td></tr><tr><td><strong>Microsoft Edge</strong></td><td>✅ Yes</td><td>✅ Yes (Per file path)</td><td>✅ Yes</td></tr><tr><td><strong>Mozilla Firefox</strong></td><td>❌ Uses download fallback</td><td>✅ Yes (Per profile)</td><td>✅ Yes</td></tr><tr><td><strong>Apple Safari</strong></td><td>❌ Uses download fallback</td><td>✅ Yes (Per file URL)</td><td>✅ Yes</td></tr></tbody></table>
+<hr>
+<h2>📄 License &amp; Source</h2>
+<p>Distributed under the MIT License. Upstream source available at <code>https://github.com/cyberagency/wiki</code>.</p></div>
         </div>
       </div>
 
@@ -439,7 +519,7 @@
             </div>
             <div class="setting-field">
               <label for="setting-startup-page" data-i18n="startupPage">Page to Display on Load</label>
-              <select id="setting-startup-page"><option value="readme">README</option></select>
+              <select id="setting-startup-page"><option value="readme">README</option><option value="test">test</option></select>
             </div>
             <div class="setting-field">
               <label for="setting-default-sort" data-i18n="defaultSort">Default Sidebar Sorting</label>
@@ -451,7 +531,7 @@
             </div>
             <div class="setting-field">
               <label for="setting-default-tag-filter" data-i18n="defaultTagFilter">Default Tag Filter on Load</label>
-              <select id="setting-default-tag-filter"><option value="">None</option><option value="Howto">#Howto</option></select>
+              <select id="setting-default-tag-filter"><option value="">None</option><option value="Howto">#Howto</option><option value="draft">#draft</option></select>
             </div>
           </div>
 
@@ -600,7 +680,176 @@
             <textarea id="editor-textarea" class="editor-textarea" placeholder="Write Markdown here..." data-i18n-placeholder="writeMarkdown"></textarea>
           </div>
           <div id="editor-preview-pane" class="editor-pane">
-            <div id="editor-preview" class="editor-preview markdown-body"></div>
+            <div id="editor-preview" class="editor-preview markdown-body"><h1>📚 Markdown Wiki</h1>
+<blockquote>A portable, offline-first, single-file Markdown wiki for your browser. Zero servers, zero databases, zero installation required.</blockquote>
+<p><code>Markdown Wiki</code> is a self-contained knowledge base compiled entirely into one HTML file (<code>wiki.html</code>). Content, tags, custom styling, markdown parsers, and data storage logic travel together inside the file.</p>
+<hr>
+<h2>✨ Core Philosophy &amp; Architecture</h2>
+<p>Most modern note-taking tools rely on heavy backend frameworks, container engines, or subscription services. <strong>Markdown Wiki</strong> is engineered around one core invariant:</p>
+<blockquote><strong>The saved <code>wiki.html</code> file is the canonical, self-contained source of truth.</strong></blockquote>
+<p>Whether copied to a USB thumb drive, synced across cloud folders, or emailed to an air-gapped terminal, opening <code>wiki.html</code> on any device immediately launches an interactive GitHub-Flavored Markdown workspace.</p>
+<hr>
+<h2>🚀 Complete Feature Reference</h2>
+<ul>
+<li><strong>Single-File Portability:</strong> All CSS, JavaScript, icons, HTML templates, and Markdown notes exist inside one file without CDN dependencies.</li>
+<li><strong>GitHub-Flavored Markdown (GFM):</strong> Fully supports task checklists (interactive checkboxes!), syntax-highlighted code fences, tables, blockquotes, and custom internal links using the <code><a href="#page-id" class="internal-link">page-id</a></code> syntax.</li>
+<li><strong>Full-Text Search &amp; Filtering:</strong> Instant filtering across page titles, content bodies, and tags using keyboard shortcuts (<code>Ctrl+K</code> or <code>/</code>).</li>
+<li><strong>Resilient Dual-Layer Persistence:</strong></li>
+<ul>
+<li><strong>Canonical Storage:</strong> Edits are serialized directly into the embedded JSON store inside the HTML DOM.</li>
+<li><strong>Autosave Recovery:</strong> Every keystroke mirrors to browser <code>IndexedDB</code>. If a tab closes without saving, recovery snapshots restore lost work automatically on reboot.</li>
+</ul>
+<li><strong>Universal Backup &amp; Exchange:</strong> Export your knowledge base as a timestamped self-contained <code>.html</code> file, a JSON backup, or individual <code>.md</code> Markdown files.</li>
+<li><strong>Typography &amp; UI Personalization:</strong> Fully custom fonts, layout spacing, corner radii, and color palettes controlled via dropdowns and swatches in the Settings panel.</li>
+<li><strong>Integrated GitHub Update Checker:</strong> Easily track upstream updates against the canonical repository (<code>https://github.com/cyberagency/wiki</code>).</li>
+</ul>
+<hr>
+<h2>📖 Detailed Usage Scenarios</h2>
+<h3>Scenario 1: Offline Field Manual / USB Drive Knowledge Base</h3>
+Keep technical documentation, incident playbooks, and server checklists on an encrypted USB flash drive. Plug the drive into any computer and double-click <code>wiki.html</code> to read or update documentation without network connectivity or installation rights.
+<h3>Scenario 2: Personal Software Documentation &amp; Snippets</h3>
+Maintain project notes, terminal commands, and Arch Linux system setup guides. Use <strong>internal links</strong> (<code><a href="#page-id" class="internal-link">page-id</a></code>) to cross-reference configuration files and organize pages with tags like <code>#Howto</code>, <code>#Config</code>, or <code>#Scripts</code>.
+<h3>Scenario 3: Cloud-Synced Multi-Device Vault</h3>
+Store <code>wiki.html</code> inside a synced directory (Nextcloud, Dropbox, Syncthing, or Google Drive). Edit notes on your desktop browser and save directly back to disk using the <strong>File System Access API</strong>; your synced file updates instantly across all connected devices.
+<hr>
+<h2>💾 Persistence &amp; Storage Guide</h2>
+<h3>1. Chromium Browsers (Chrome, Edge, Brave, Opera)</h3>
+Chromium browsers support the <strong>File System Access API</strong>. Click <strong>💾 Save / Import -&gt; Save As File...</strong> once to link the application to your local <code>wiki.html</code> file. Subsequent <code>Ctrl+S</code> commands write updates <strong>directly back to your disk file</strong> without generating duplicate downloads.
+<h3>2. Firefox &amp; Apple Safari (Universal Fallback)</h3>
+Because Firefox and Safari sandbox <code>file://</code> modification, pressing <code>Ctrl+S</code> (or clicking <strong>Save Canonical HTML</strong>) generates a timestamped <code>.html</code> download containing all your latest pages. Simply replace your old file with the newly downloaded copy.
+<h3>3. Crash Recovery (IndexedDB)</h3>
+Every edit is automatically mirrored to <code>IndexedDB</code>. If your browser crashes or the tab is closed before saving to HTML, the startup engine detects the newer unsaved snapshot and prompts you to restore your changes.
+<hr>
+<h2>⌨️ Keyboard Shortcuts</h2>
+<table><tbody><tr><th>Shortcut</th><th>Action</th></tr><tr><td><code>Ctrl + K</code> / <code>Cmd + K</code></td><td>Focus instant search bar</td></tr><tr><td><code>Ctrl + N</code> / <code>Cmd + N</code></td><td>Create a new wiki page</td></tr><tr><td><code>Ctrl + E</code> / <code>Cmd + E</code></td><td>Edit active page</td></tr><tr><td><code>Ctrl + S</code> / <code>Cmd + S</code></td><td>Save active editor / Save canonical HTML</td></tr><tr><td><code>Escape</code></td><td>Close dialogs / Exit search focus</td></tr></tbody></table>
+<hr>
+<h1>Universally Supported Programming Languages</h1>
+<p>This document lists programming languages with the highest compatibility across Markdown renderers (GitHub, GitLab, VS Code, Bitbucket, etc.), followed by syntax examples.</p>
+<h2>Supported Languages Table</h2>
+<table><tbody><tr><th>Language</th><th>Identifiers</th><th>Category</th></tr><tr><td><strong>Python</strong></td><td><code>python</code>, <code>py</code></td><td>Scripting / Data Science</td></tr><tr><td><strong>JavaScript</strong></td><td><code>javascript</code>, <code>js</code></td><td>Web Frontend / Node.js</td></tr><tr><td><strong>TypeScript</strong></td><td><code>typescript</code>, <code>ts</code></td><td>Web Frontend / Node.js</td></tr><tr><td><strong>Java</strong></td><td><code>java</code></td><td>Enterprise Backend / Android</td></tr><tr><td><strong>C</strong></td><td><code>c</code></td><td>Systems Programming</td></tr><tr><td><strong>C++</strong></td><td><code>cpp</code>, <code>c++</code></td><td>Systems / Game Engines</td></tr><tr><td><strong>C#</strong></td><td><code>csharp</code>, <code>cs</code>, <code>c#</code></td><td>.NET / Unity</td></tr><tr><td><strong>Go</strong></td><td><code>go</code>, <code>golang</code></td><td>Cloud / Microservices</td></tr><tr><td><strong>Rust</strong></td><td><code>rust</code></td><td>Systems / Memory Safety</td></tr><tr><td><strong>Ruby</strong></td><td><code>ruby</code>, <code>rb</code></td><td>Web Backend (Rails)</td></tr><tr><td><strong>PHP</strong></td><td><code>php</code></td><td>Web Backend</td></tr><tr><td><strong>Swift</strong></td><td><code>swift</code></td><td>iOS / macOS</td></tr><tr><td><strong>Kotlin</strong></td><td><code>kotlin</code>, <code>kt</code></td><td>Android / JVM</td></tr><tr><td><strong>HTML</strong></td><td><code>html</code></td><td>Markup</td></tr><tr><td><strong>CSS</strong></td><td><code>css</code></td><td>Styling</td></tr><tr><td><strong>SQL</strong></td><td><code>sql</code></td><td>Database Queries</td></tr><tr><td><strong>Shell/Bash</strong></td><td><code>bash</code>, <code>sh</code>, <code>shell</code>, <code>zsh</code></td><td>Scripting / DevOps</td></tr><tr><td><strong>JSON</strong></td><td><code>json</code></td><td>Data Interchange</td></tr><tr><td><strong>YAML</strong></td><td><code>yaml</code>, <code>yml</code></td><td>Configuration</td></tr><tr><td><strong>XML</strong></td><td><code>xml</code></td><td>Markup / Data</td></tr><tr><td><strong>Diff</strong></td><td><code>diff</code>, <code>patch</code></td><td>Code Changes</td></tr><tr><td><strong>Markdown</strong></td><td><code>markdown</code>, <code>md</code></td><td>Documentation</td></tr><tr><td><strong>Lua</strong></td><td><code>lua</code></td><td>Scripting / Games</td></tr><tr><td><strong>Perl</strong></td><td><code>perl</code>, <code>pl</code></td><td>Text Processing</td></tr><tr><td><strong>R</strong></td><td><code>r</code></td><td>Statistics</td></tr><tr><td><strong>Scala</strong></td><td><code>scala</code></td><td>JVM / Big Data</td></tr><tr><td><strong>Haskell</strong></td><td><code>haskell</code>, <code>hs</code></td><td>Functional</td></tr><tr><td><strong>Makefile</strong></td><td><code>makefile</code></td><td>Build Automation</td></tr></tbody></table>
+<hr>
+<h2>Syntax Samples</h2>
+<h3>1. Python</h3>
+<pre class="language-python"><code class="language-python"><span class="token keyword">def</span> greet<span class="token punctuation">(</span>name<span class="token punctuation">:</span> str<span class="token punctuation">)</span> -&gt; str<span class="token punctuation">:</span>
+    <span class="token keyword">return</span> f<span class="token string">"Hello, {name}!"</span>
+</code><p><code class="language-python"><span class="token keyword">print</span><span class="token punctuation">(</span>greet<span class="token punctuation">(</span><span class="token string">"World"</span><span class="token punctuation">)</span><span class="token punctuation">)</span></code></p></pre><p></p>
+<h3>2. JavaScript</h3>
+<pre class="language-javascript"><code class="language-javascript"><span class="token keyword">const</span> greet <span class="token operator">=</span> <span class="token punctuation">(</span>name<span class="token punctuation">)</span> <span class="token operator">=</span><span class="token operator">&gt;</span> Hello<span class="token punctuation">,</span> $<span class="token punctuation">{</span>name<span class="token punctuation">}</span><span class="token operator">!</span><span class="token punctuation">;</span>
+console<span class="token punctuation">.</span><span class="token function">log</span><span class="token punctuation">(</span><span class="token function">greet</span><span class="token punctuation">(</span><span class="token string">"World"</span><span class="token punctuation">)</span><span class="token punctuation">)</span><span class="token punctuation">;</span></code></pre>
+<h3>3. TypeScript</h3>
+<pre class="language-typescript"><code class="language-typescript">interface User <span class="token punctuation">{</span>
+    id<span class="token punctuation">:</span> number<span class="token punctuation">;</span>
+    name<span class="token punctuation">:</span> string<span class="token punctuation">;</span>
+<span class="token punctuation">}</span>
+</code><p><code class="language-typescript"><span class="token keyword">const</span> user<span class="token punctuation">:</span> User <span class="token operator">=</span> <span class="token punctuation">{</span> id<span class="token punctuation">:</span> <span class="token number">1</span><span class="token punctuation">,</span> name<span class="token punctuation">:</span> <span class="token string">"Alice"</span> <span class="token punctuation">}</span><span class="token punctuation">;</span></code></p></pre><p></p>
+<h3>4. Java</h3>
+<pre class="language-java"><code class="language-java"><span class="token keyword">public</span> <span class="token keyword">class</span> Main <span class="token punctuation">{</span>
+    <span class="token keyword">public</span> <span class="token keyword">static</span> <span class="token keyword">void</span> <span class="token function">main</span><span class="token punctuation">(</span>String<span class="token punctuation">[</span><span class="token punctuation">]</span> args<span class="token punctuation">)</span> <span class="token punctuation">{</span>
+        System<span class="token punctuation">.</span>out<span class="token punctuation">.</span><span class="token function">println</span><span class="token punctuation">(</span><span class="token string">"Hello, World!"</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+    <span class="token punctuation">}</span>
+<span class="token punctuation">}</span></code></pre>
+<h3>5. C</h3>
+<pre class="language-c"><code class="language-c">#include &lt;stdio<span class="token punctuation">.</span>h&gt;
+</code><p><code class="language-c"><span class="token keyword">int</span> <span class="token function">main</span><span class="token punctuation">(</span><span class="token punctuation">)</span> <span class="token punctuation">{</span>
+    <span class="token function">printf</span><span class="token punctuation">(</span><span class="token string">"Hello, World!\n"</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+    <span class="token keyword">return</span> <span class="token number">0</span><span class="token punctuation">;</span>
+<span class="token punctuation">}</span></code></p></pre><p></p>
+<h3>6. C++</h3>
+<pre class="language-cpp"><code class="language-cpp">#include &lt;iostream&gt;
+</code><p><code class="language-cpp"><span class="token keyword">int</span> <span class="token function">main</span><span class="token punctuation">(</span><span class="token punctuation">)</span> <span class="token punctuation">{</span>
+    std<span class="token operator">:</span><span class="token operator">:</span>cout <span class="token operator">&lt;&lt;</span> <span class="token string">"Hello, World!"</span> <span class="token operator">&lt;&lt;</span> std<span class="token operator">:</span><span class="token operator">:</span>endl<span class="token punctuation">;</span>
+    <span class="token keyword">return</span> <span class="token number">0</span><span class="token punctuation">;</span>
+<span class="token punctuation">}</span></code></p></pre><p></p>
+<h3>7. C#</h3>
+<pre class="language-csharp"><code class="language-csharp"><span class="token keyword">using</span> System<span class="token punctuation">;</span>
+</code><p><code class="language-csharp"><span class="token keyword">class</span> Program <span class="token punctuation">{</span>
+    <span class="token keyword">static</span> <span class="token keyword">void</span> <span class="token function">Main</span><span class="token punctuation">(</span><span class="token punctuation">)</span> <span class="token punctuation">{</span>
+        Console<span class="token punctuation">.</span><span class="token function">WriteLine</span><span class="token punctuation">(</span><span class="token string">"Hello, World!"</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+    <span class="token punctuation">}</span>
+<span class="token punctuation">}</span></code></p></pre><p></p>
+<h3>8. Go</h3>
+<pre class="language-go"><code class="language-go">package main
+<span class="token keyword">import</span> <span class="token string">"fmt"</span>
+</code><p><code class="language-go">func <span class="token function">main</span><span class="token punctuation">(</span><span class="token punctuation">)</span> <span class="token punctuation">{</span>
+    fmt<span class="token punctuation">.</span><span class="token function">Println</span><span class="token punctuation">(</span><span class="token string">"Hello, World!"</span><span class="token punctuation">)</span>
+<span class="token punctuation">}</span></code></p></pre><p></p>
+<h3>9. Rust</h3>
+<pre class="language-rust"><code class="language-rust">fn <span class="token function">main</span><span class="token punctuation">(</span><span class="token punctuation">)</span> <span class="token punctuation">{</span>
+    println<span class="token operator">!</span><span class="token punctuation">(</span><span class="token string">"Hello, World!"</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+<span class="token punctuation">}</span></code></pre>
+<h3>10. Ruby</h3>
+<pre class="language-ruby"><code class="language-ruby">def <span class="token function">greet</span><span class="token punctuation">(</span>name<span class="token punctuation">)</span>
+  <span class="token string">"Hello, #{name}!"</span>
+end
+</code><p><code class="language-ruby">puts <span class="token function">greet</span><span class="token punctuation">(</span><span class="token string">"World"</span><span class="token punctuation">)</span></code></p></pre><p></p>
+<h3>11. PHP</h3>
+<pre class="language-php"><code class="language-php"><span class="token operator">&lt;</span><span class="token operator">?</span>php
+echo <span class="token string">"Hello, World!"</span><span class="token punctuation">;</span>
+<span class="token operator">?</span><span class="token operator">&gt;</span></code></pre>
+<h3>12. Swift</h3>
+<pre class="language-swift"><code class="language-swift"><span class="token function">print</span><span class="token punctuation">(</span><span class="token string">"Hello, World!"</span><span class="token punctuation">)</span></code></pre>
+<h3>13. Kotlin</h3>
+<pre class="language-kotlin"><code class="language-kotlin">fun <span class="token function">main</span><span class="token punctuation">(</span><span class="token punctuation">)</span> <span class="token punctuation">{</span>
+    <span class="token function">println</span><span class="token punctuation">(</span><span class="token string">"Hello, World!"</span><span class="token punctuation">)</span>
+<span class="token punctuation">}</span></code></pre>
+<h3>14. HTML</h3>
+<pre class="language-html"><code class="language-html"><span class="token tag"><span class="token tag"><span class="token punctuation">&lt;</span>!DOCTYPE</span> html<span class="token punctuation">&gt;</span></span>
+<span class="token tag"><span class="token tag"><span class="token punctuation">&lt;</span>html</span><span class="token punctuation">&gt;</span></span>
+  <span class="token tag"><span class="token tag"><span class="token punctuation">&lt;</span>body</span><span class="token punctuation">&gt;</span></span>
+    <span class="token tag"><span class="token tag"><span class="token punctuation">&lt;</span>h1</span><span class="token punctuation">&gt;</span></span>Hello, World!<span class="token tag"><span class="token tag"><span class="token punctuation">&lt;/</span>h1</span><span class="token punctuation">&gt;</span></span>
+  <span class="token tag"><span class="token tag"><span class="token punctuation">&lt;/</span>body</span><span class="token punctuation">&gt;</span></span>
+<span class="token tag"><span class="token tag"><span class="token punctuation">&lt;/</span>html</span><span class="token punctuation">&gt;</span></span></code></pre>
+<h3>15. CSS</h3>
+<pre class="language-css"><code class="language-css">body <span class="token punctuation">{</span>
+    <span class="token property">background-color</span><span class="token punctuation">:</span> #f0f0f0<span class="token punctuation">;</span>
+    <span class="token property">font-family</span><span class="token punctuation">:</span> Arial, sans-serif<span class="token punctuation">;</span>
+<span class="token punctuation">}</span></code></pre>
+<h3>16. SQL</h3>
+<pre class="language-sql"><code class="language-sql"><span class="token keyword">SELECT</span> * <span class="token keyword">FROM</span> users <span class="token keyword">WHERE</span> active = true;</code></pre>
+<h3>17. Bash</h3>
+<pre class="language-bash"><code class="language-bash"><span class="token comment">#!/bin/bash</span>
+echo <span class="token string">"Hello, World!"</span></code></pre>
+<h3>18. JSON</h3>
+<pre class="language-json"><code class="language-json"><span class="token punctuation">{</span>
+  <span class="token property">"message"</span><span class="token punctuation">:</span> <span class="token string">"Hello, World!"</span><span class="token punctuation">,</span>
+  <span class="token property">"status"</span><span class="token punctuation">:</span> <span class="token string">"success"</span>
+<span class="token punctuation">}</span></code></pre>
+<h3>19. YAML</h3>
+<pre class="language-yaml"><code class="language-yaml">message<span class="token punctuation">:</span> Hello<span class="token punctuation">,</span> World<span class="token operator">!</span>
+status<span class="token punctuation">:</span> success</code></pre>
+<h3>20. XML</h3>
+<pre class="language-xml"><code class="language-xml"><span class="token tag"><span class="token tag"><span class="token punctuation">&lt;</span>root</span><span class="token punctuation">&gt;</span></span>
+  <span class="token tag"><span class="token tag"><span class="token punctuation">&lt;</span>message</span><span class="token punctuation">&gt;</span></span>Hello, World!<span class="token tag"><span class="token tag"><span class="token punctuation">&lt;/</span>message</span><span class="token punctuation">&gt;</span></span>
+<span class="token tag"><span class="token tag"><span class="token punctuation">&lt;/</span>root</span><span class="token punctuation">&gt;</span></span></code></pre>
+<h3>21. Diff</h3>
+<pre class="language-diff"><code class="language-diff"><span class="token operator">-</span> console<span class="token punctuation">.</span><span class="token function">log</span><span class="token punctuation">(</span><span class="token string">"Old"</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+<span class="token operator">+</span> console<span class="token punctuation">.</span><span class="token function">log</span><span class="token punctuation">(</span><span class="token string">"New"</span><span class="token punctuation">)</span><span class="token punctuation">;</span></code></pre>
+<h3>22. Markdown</h3>
+<pre class="language-markdown"><code class="language-markdown"># Heading
+Bold Text</code></pre>
+<h3>23. Lua</h3>
+<pre class="language-lua"><code class="language-lua"><span class="token function">print</span><span class="token punctuation">(</span><span class="token string">"Hello, World!"</span><span class="token punctuation">)</span></code></pre>
+<h3>24. Perl</h3>
+<pre class="language-perl"><code class="language-perl">print <span class="token string">"Hello, World!\n"</span><span class="token punctuation">;</span></code></pre>
+<h3>25. R</h3>
+<pre class="language-r"><code class="language-r"><span class="token function">print</span><span class="token punctuation">(</span><span class="token string">"Hello, World!"</span><span class="token punctuation">)</span></code></pre>
+<h3>26. Scala</h3>
+<pre class="language-scala"><code class="language-scala">object Main <span class="token keyword">extends</span> App <span class="token punctuation">{</span>
+  <span class="token function">println</span><span class="token punctuation">(</span><span class="token string">"Hello, World!"</span><span class="token punctuation">)</span>
+<span class="token punctuation">}</span></code></pre>
+<h3>27. Haskell</h3>
+<pre class="language-haskell"><code class="language-haskell">main <span class="token punctuation">:</span><span class="token punctuation">:</span> IO <span class="token punctuation">(</span><span class="token punctuation">)</span>
+main <span class="token operator">=</span> putStrLn <span class="token string">"Hello, World!"</span></code></pre>
+<h3>28. Makefile</h3>
+<pre class="language-makefile"><code class="language-makefile">all<span class="token punctuation">:</span>
+	echo <span class="token string">"Hello, World!"</span></code></pre>
+   
+<hr>
+<h2>🌐 Browser Compatibility Matrix</h2>
+<table><tbody><tr><th>Browser</th><th>Direct Save (File System Access API)</th><th>IndexedDB Recovery (<code>file://</code>)</th><th>LocalStorage (<code>file://</code>)</th></tr><tr><td><strong>Google Chrome</strong></td><td>✅ Yes</td><td>✅ Yes (Per file path)</td><td>✅ Yes</td></tr><tr><td><strong>Microsoft Edge</strong></td><td>✅ Yes</td><td>✅ Yes (Per file path)</td><td>✅ Yes</td></tr><tr><td><strong>Mozilla Firefox</strong></td><td>❌ Uses download fallback</td><td>✅ Yes (Per profile)</td><td>✅ Yes</td></tr><tr><td><strong>Apple Safari</strong></td><td>❌ Uses download fallback</td><td>✅ Yes (Per file URL)</td><td>✅ Yes</td></tr></tbody></table>
+<hr>
+<h2>📄 License &amp; Source</h2>
+<p>Distributed under the MIT License. Upstream source available at <code>https://github.com/cyberagency/wiki</code>.</p></div>
           </div>
         </div>
         <div style="display: flex; justify-content: flex-end; gap: 8px; margin-top: 12px;">
@@ -626,7 +875,7 @@
   <div class="modal-overlay" id="modal-recovery-conflict">
     <div class="modal-box">
       <h3>Recovery Snapshot Detected</h3>
-      <p id="recovery-modal-desc">Your canonical HTML file is at revision #34, but an unsaved recovery snapshot exists at revision #68. Which version do you want to load?</p>
+      <p id="recovery-modal-desc">Your canonical HTML file is at revision #1, but an unsaved recovery snapshot exists at revision #3. Which version do you want to load?</p>
       <div class="modal-actions">
         <button class="btn" id="btn-modal-use-canonical">Use Saved Wiki</button>
         <button class="btn btn-primary" id="btn-modal-recover-snapshot">Recover Unsaved Changes</button>
@@ -666,7 +915,7 @@
   <!-- Canonical Data Store Embedded in HTML -->
   <script type="application/json" id="wiki-data">
 {
-  "schemaVersion": 4,
+  "schemaVersion": 1,
   "wikiId": "f81d4fae-7dec-11d0-a765-00a0c91e6bf6",
   "revision": 1,
   "settings": {
@@ -678,6 +927,10 @@
     "headerHeight": 55,
     "buttonSize": "small",
     "radius": 10,
+    "colorAccent": "#2b4d73",
+    "colorAccentHover": "#255693",
+    "colorBtnBg": "#6a6b6c",
+    "colorBtnHover": "#64696d",
     "titleColor": "#cdaa60",
     "titleFont": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
     "titleSize": 1.1,
@@ -685,10 +938,6 @@
     "sidebarFont": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
     "pageColor": "#d2dee9",
     "pageFont": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
-    "colorAccent": "#2b4d73",
-    "colorAccentHover": "#255693",
-    "colorBtnBg": "#6a6b6c",
-    "colorBtnHover": "#64696d",
     "sidebarVisible": true,
     "startupPageId": "readme",
     "defaultSort": "alpha",
@@ -700,30 +949,200 @@
   "wiki": {
     "title": "Markdown Wiki",
     "created": "2026-08-03T10:00:00Z",
-    "modified": "2026-08-04T09:35:47.234Z"
+    "modified": "2026-08-04T12:21:26.590Z"
   },
   "pages": [
     {
       "id": "readme",
       "title": "README",
-      "content": "# 📚 Markdown Wiki\n\n> A portable, offline-first, single-file Markdown wiki for your browser. Zero servers, zero databases, zero installation required.\n\n`Markdown Wiki` is a self-contained knowledge base compiled entirely into one HTML file (`wiki.html`). Content, tags, custom styling, markdown parsers, and data storage logic travel together inside the file.\n\n---\n\n## ✨ Core Philosophy & Architecture\n\nMost modern note-taking tools rely on heavy backend frameworks, container engines, or subscription services. **Markdown Wiki** is engineered around one core invariant:\n\n> **The saved `wiki.html` file is the canonical, self-contained source of truth.**\n\nWhether copied to a USB thumb drive, synced across cloud folders, or emailed to an air-gapped terminal, opening `wiki.html` on any device immediately launches an interactive GitHub-Flavored Markdown workspace.\n\n---\n\n## 🚀 Complete Feature Reference\n\n- **Single-File Portability:** All CSS, JavaScript, icons, HTML templates, and Markdown notes exist inside one file without CDN dependencies.\n- **GitHub-Flavored Markdown (GFM):** Fully supports task checklists (interactive checkboxes!), syntax-highlighted code fences, tables, blockquotes, and custom internal links using the `[[page-id]]` syntax.\n- **Full-Text Search & Filtering:** Instant filtering across page titles, content bodies, and tags using keyboard shortcuts (`Ctrl+K` or `/`).\n- **Resilient Dual-Layer Persistence:**\n  - **Canonical Storage:** Edits are serialized directly into the embedded JSON store inside the HTML DOM.\n  - **Autosave Recovery:** Every keystroke mirrors to browser `IndexedDB`. If a tab closes without saving, recovery snapshots restore lost work automatically on reboot.\n- **Universal Backup & Exchange:** Export your knowledge base as a timestamped self-contained `.html` file, a JSON backup, or individual `.md` Markdown files.\n- **Typography & UI Personalization:** Fully custom fonts, layout spacing, corner radii, and color palettes controlled via dropdowns and swatches in the Settings panel.\n- **Integrated GitHub Update Checker:** Easily track upstream updates against the canonical repository (`https://github.com/cyberagency/wiki`).\n\n---\n\n## 📖 Detailed Usage Scenarios\n\n### Scenario 1: Offline Field Manual / USB Drive Knowledge Base\nKeep technical documentation, incident playbooks, and server checklists on an encrypted USB flash drive. Plug the drive into any computer and double-click `wiki.html` to read or update documentation without network connectivity or installation rights.\n\n### Scenario 2: Personal Software Documentation & Snippets\nMaintain project notes, terminal commands, and Arch Linux system setup guides. Use **internal links** (`[[page-id]]`) to cross-reference configuration files and organize pages with tags like `#Howto`, `#Config`, or `#Scripts`.\n\n### Scenario 3: Cloud-Synced Multi-Device Vault\nStore `wiki.html` inside a synced directory (Nextcloud, Dropbox, Syncthing, or Google Drive). Edit notes on your desktop browser and save directly back to disk using the **File System Access API**; your synced file updates instantly across all connected devices.\n\n---\n\n## 💾 Persistence & Storage Guide\n\n### 1. Chromium Browsers (Chrome, Edge, Brave, Opera)\nChromium browsers support the **File System Access API**. Click **💾 Save / Import -> Save As File...** once to link the application to your local `wiki.html` file. Subsequent `Ctrl+S` commands write updates **directly back to your disk file** without generating duplicate downloads.\n\n### 2. Firefox & Apple Safari (Universal Fallback)\nBecause Firefox and Safari sandbox `file://` modification, pressing `Ctrl+S` (or clicking **Save Canonical HTML**) generates a timestamped `.html` download containing all your latest pages. Simply replace your old file with the newly downloaded copy.\n\n### 3. Crash Recovery (IndexedDB)\nEvery edit is automatically mirrored to `IndexedDB`. If your browser crashes or the tab is closed before saving to HTML, the startup engine detects the newer unsaved snapshot and prompts you to restore your changes.\n\n---\n\n## ⌨️ Keyboard Shortcuts\n\n| Shortcut | Action |\n| :--- | :--- |\n| `Ctrl + K` / `Cmd + K` | Focus instant search bar |\n| `Ctrl + N` / `Cmd + N` | Create a new wiki page |\n| `Ctrl + E` / `Cmd + E` | Edit active page |\n| `Ctrl + S` / `Cmd + S` | Save active editor / Save canonical HTML |\n| `Escape` | Close dialogs / Exit search focus |\n\n---\n\n## 🌐 Browser Compatibility Matrix\n\n| Browser | Direct Save (File System Access API) | IndexedDB Recovery (`file://`) | LocalStorage (`file://`) |\n| :--- | :--- | :--- | :--- |\n| **Google Chrome** | ✅ Yes | ✅ Yes (Per file path) | ✅ Yes |\n| **Microsoft Edge** | ✅ Yes | ✅ Yes (Per file path) | ✅ Yes |\n| **Mozilla Firefox** | ❌ Uses download fallback | ✅ Yes (Per profile) | ✅ Yes |\n| **Apple Safari** | ❌ Uses download fallback | ✅ Yes (Per file URL) | ✅ Yes |\n\n---\n\n## 📄 License & Source\n\nDistributed under the MIT License. Upstream source available at `https://github.com/cyberagency/wiki`.\n\n---\n\n## 🌍 LANGUAGES\n\nMarkdown Wiki supports **Unicode text in Markdown content**. You can write pages in different languages, mix languages on the same page, and use Unicode characters in headings, paragraphs, lists, tables, blockquotes, and other supported Markdown elements.\n\nThe **wiki interface language** and the **language of your Markdown content** are independent. The interface currently supports **English, Français, Nederlands, and Deutsch**, while Markdown pages can contain text in any Unicode-supported writing system.\n\n### English\n\n> Welcome to Markdown Wiki. This page demonstrates multilingual Markdown content.\n\n### Français\n\n> Bienvenue dans Markdown Wiki. Cette page démontre la prise en charge du contenu Markdown multilingue.\n\n### Nederlands\n\n> Welkom bij Markdown Wiki. Deze pagina toont meertalige Markdown-inhoud.\n\n### Deutsch\n\n> Willkommen bei Markdown Wiki. Diese Seite demonstriert mehrsprachige Markdown-Inhalte.\n\n### Español\n\n> Bienvenido a Markdown Wiki. Esta página demuestra contenido Markdown multilingüe.\n\n### Italiano\n\n> Benvenuto in Markdown Wiki. Questa pagina dimostra contenuti Markdown multilingue.\n\n### Português\n\n> Bem-vindo ao Markdown Wiki. Esta página demonstra conteúdo Markdown multilíngue.\n\n### Polski\n\n> Witamy w Markdown Wiki. Ta strona pokazuje wielojęzyczną zawartość Markdown.\n\n### Русский\n\n> Добро пожаловать в Markdown Wiki. Эта страница демонстрирует многоязычное содержимое Markdown.\n\n### Ελληνικά\n\n> Καλώς ήρθατε στο Markdown Wiki. Αυτή η σελίδα παρουσιάζει περιεχόμενο Markdown σε πολλές γλώσσες.\n\n### العربية\n\n> مرحبًا بك في Markdown Wiki. توضح هذه الصفحة دعم محتوى Markdown متعدد اللغات.\n\n### עברית\n\n> ברוכים הבאים ל-Markdown Wiki. דף זה מדגים תוכן Markdown רב-לשוני.\n\n### हिन्दी\n\n> Markdown Wiki में आपका स्वागत है। यह पृष्ठ बहुभाषी Markdown सामग्री को प्रदर्शित करता है।\n\n### ไทย\n\n> ยินดีต้อนรับสู่ Markdown Wiki หน้านี้แสดงเนื้อหา Markdown หลายภาษา\n\n### 中文\n\n> 欢迎使用 Markdown Wiki。本页面展示多语言 Markdown 内容。\n\n### 日本語\n\n> Markdown Wikiへようこそ。このページでは、多言語のMarkdownコンテンツを紹介します。\n\n### 한국어\n\n> Markdown Wiki에 오신 것을 환영합니다. 이 페이지는 다국어 Markdown 콘텐츠를 보여줍니다.\n\n### Mixed-Language Markdown\n\nMarkdown content can also mix languages in a single page:\n\n- **English:** Documentation and notes\n- **Français :** Documentation et notes\n- **Nederlands:** Documentatie en notities\n- **Deutsch:** Dokumentation und Notizen\n- **日本語:** ドキュメントとメモ\n- **中文:** 文档和笔记\n- **한국어:** 문서 및 메모\n- **العربية:** الوثائق والملاحظات\n\n### Multilingual Table\n\n| Language | Example |\n| :--- | :--- |\n| English | Hello |\n| Français | Bonjour |\n| Nederlands | Hallo |\n| Deutsch | Hallo |\n| Español | Hola |\n| Italiano | Ciao |\n| Português | Olá |\n| Polski | Cześć |\n| Русский | Привет |\n| Ελληνικά | Γεια σου |\n| العربية | مرحبًا |\n| עברית | שלום |\n| हिन्दी | नमस्ते |\n| ไทย | สวัสดี |\n| 中文 | 你好 |\n| 日本語 | こんにちは |\n| 한국어 | 안녕하세요 |\n\n### Unicode and Markdown\n\nUnicode characters can be used directly in Markdown content, including:\n\n- Latin characters: `é`, `à`, `ç`, `ñ`, `ø`, `ß`\n- Cyrillic: `Привет`\n- Greek: `Καλημέρα`\n- Arabic: `مرحبا`\n- Hebrew: `שלום`\n- Devanagari: `नमस्ते`\n- Thai: `สวัสดี`\n- Chinese: `你好`\n- Japanese: `こんにちは`\n- Korean: `안녕하세요`\n\nThis support is intended for **Markdown content**. It does not automatically translate pages or change the wiki interface language.\n",
+      "content": "# 📚 Markdown Wiki\n\n> A portable, offline-first, single-file Markdown wiki for your browser. Zero servers, zero databases, zero installation required.\n\n`Markdown Wiki` is a self-contained knowledge base compiled entirely into one HTML file (`wiki.html`). Content, tags, custom styling, markdown parsers, and data storage logic travel together inside the file.\n\n---\n\n## ✨ Core Philosophy & Architecture\n\nMost modern note-taking tools rely on heavy backend frameworks, container engines, or subscription services. **Markdown Wiki** is engineered around one core invariant:\n\n> **The saved `wiki.html` file is the canonical, self-contained source of truth.**\n\nWhether copied to a USB thumb drive, synced across cloud folders, or emailed to an air-gapped terminal, opening `wiki.html` on any device immediately launches an interactive GitHub-Flavored Markdown workspace.\n\n---\n\n## 🚀 Complete Feature Reference\n\n- **Single-File Portability:** All CSS, JavaScript, icons, HTML templates, and Markdown notes exist inside one file without CDN dependencies.\n- **GitHub-Flavored Markdown (GFM):** Fully supports task checklists (interactive checkboxes!), syntax-highlighted code fences, tables, blockquotes, and custom internal links using the `[[page-id]]` syntax.\n- **Full-Text Search & Filtering:** Instant filtering across page titles, content bodies, and tags using keyboard shortcuts (`Ctrl+K` or `/`).\n- **Resilient Dual-Layer Persistence:**\n  - **Canonical Storage:** Edits are serialized directly into the embedded JSON store inside the HTML DOM.\n  - **Autosave Recovery:** Every keystroke mirrors to browser `IndexedDB`. If a tab closes without saving, recovery snapshots restore lost work automatically on reboot.\n- **Universal Backup & Exchange:** Export your knowledge base as a timestamped self-contained `.html` file, a JSON backup, or individual `.md` Markdown files.\n- **Typography & UI Personalization:** Fully custom fonts, layout spacing, corner radii, and color palettes controlled via dropdowns and swatches in the Settings panel.\n- **Integrated GitHub Update Checker:** Easily track upstream updates against the canonical repository (`https://github.com/cyberagency/wiki`).\n\n---\n\n## 📖 Detailed Usage Scenarios\n\n### Scenario 1: Offline Field Manual / USB Drive Knowledge Base\nKeep technical documentation, incident playbooks, and server checklists on an encrypted USB flash drive. Plug the drive into any computer and double-click `wiki.html` to read or update documentation without network connectivity or installation rights.\n\n### Scenario 2: Personal Software Documentation & Snippets\nMaintain project notes, terminal commands, and Arch Linux system setup guides. Use **internal links** (`[[page-id]]`) to cross-reference configuration files and organize pages with tags like `#Howto`, `#Config`, or `#Scripts`.\n\n### Scenario 3: Cloud-Synced Multi-Device Vault\nStore `wiki.html` inside a synced directory (Nextcloud, Dropbox, Syncthing, or Google Drive). Edit notes on your desktop browser and save directly back to disk using the **File System Access API**; your synced file updates instantly across all connected devices.\n\n---\n\n## 💾 Persistence & Storage Guide\n\n### 1. Chromium Browsers (Chrome, Edge, Brave, Opera)\nChromium browsers support the **File System Access API**. Click **💾 Save / Import -> Save As File...** once to link the application to your local `wiki.html` file. Subsequent `Ctrl+S` commands write updates **directly back to your disk file** without generating duplicate downloads.\n\n### 2. Firefox & Apple Safari (Universal Fallback)\nBecause Firefox and Safari sandbox `file://` modification, pressing `Ctrl+S` (or clicking **Save Canonical HTML**) generates a timestamped `.html` download containing all your latest pages. Simply replace your old file with the newly downloaded copy.\n\n### 3. Crash Recovery (IndexedDB)\nEvery edit is automatically mirrored to `IndexedDB`. If your browser crashes or the tab is closed before saving to HTML, the startup engine detects the newer unsaved snapshot and prompts you to restore your changes.\n\n---\n\n## ⌨️ Keyboard Shortcuts\n\n| Shortcut | Action |\n| :--- | :--- |\n| `Ctrl + K` / `Cmd + K` | Focus instant search bar |\n| `Ctrl + N` / `Cmd + N` | Create a new wiki page |\n| `Ctrl + E` / `Cmd + E` | Edit active page |\n| `Ctrl + S` / `Cmd + S` | Save active editor / Save canonical HTML |\n| `Escape` | Close dialogs / Exit search focus |\n\n---\n\n# Universally Supported Programming Languages\n\nThis document lists programming languages with the highest compatibility across Markdown renderers (GitHub, GitLab, VS Code, Bitbucket, etc.), followed by syntax examples.\n\n## Supported Languages Table\n\n| Language | Identifiers | Category |\n| :--- | :--- | :--- |\n| **Python** | `python`, `py` | Scripting / Data Science |\n| **JavaScript** | `javascript`, `js` | Web Frontend / Node.js |\n| **TypeScript** | `typescript`, `ts` | Web Frontend / Node.js |\n| **Java** | `java` | Enterprise Backend / Android |\n| **C** | `c` | Systems Programming |\n| **C++** | `cpp`, `c++` | Systems / Game Engines |\n| **C#** | `csharp`, `cs`, `c#` | .NET / Unity |\n| **Go** | `go`, `golang` | Cloud / Microservices |\n| **Rust** | `rust` | Systems / Memory Safety |\n| **Ruby** | `ruby`, `rb` | Web Backend (Rails) |\n| **PHP** | `php` | Web Backend |\n| **Swift** | `swift` | iOS / macOS |\n| **Kotlin** | `kotlin`, `kt` | Android / JVM |\n| **HTML** | `html` | Markup |\n| **CSS** | `css` | Styling |\n| **SQL** | `sql` | Database Queries |\n| **Shell/Bash** | `bash`, `sh`, `shell`, `zsh` | Scripting / DevOps |\n| **JSON** | `json` | Data Interchange |\n| **YAML** | `yaml`, `yml` | Configuration |\n| **XML** | `xml` | Markup / Data |\n| **Diff** | `diff`, `patch` | Code Changes |\n| **Markdown** | `markdown`, `md` | Documentation |\n| **Lua** | `lua` | Scripting / Games |\n| **Perl** | `perl`, `pl` | Text Processing |\n| **R** | `r` | Statistics |\n| **Scala** | `scala` | JVM / Big Data |\n| **Haskell** | `haskell`, `hs` | Functional |\n| **Makefile** | `makefile` | Build Automation |\n\n---\n\n## Syntax Samples\n\n### 1. Python\n```python\ndef greet(name: str) -> str:\n    return f\"Hello, {name}!\"\n\nprint(greet(\"World\"))\n```\n\n### 2. JavaScript\n```javascript\nconst greet = (name) => `Hello, ${name}!`;\nconsole.log(greet(\"World\"));\n```\n\n### 3. TypeScript\n```typescript\ninterface User {\n    id: number;\n    name: string;\n}\n\nconst user: User = { id: 1, name: \"Alice\" };\n```\n\n### 4. Java\n```java\npublic class Main {\n    public static void main(String[] args) {\n        System.out.println(\"Hello, World!\");\n    }\n}\n```\n\n### 5. C\n```c\n#include <stdio.h>\n\nint main() {\n    printf(\"Hello, World!\\n\");\n    return 0;\n}\n```\n\n### 6. C++\n```cpp\n#include <iostream>\n\nint main() {\n    std::cout << \"Hello, World!\" << std::endl;\n    return 0;\n}\n```\n\n### 7. C#\n```csharp\nusing System;\n\nclass Program {\n    static void Main() {\n        Console.WriteLine(\"Hello, World!\");\n    }\n}\n```\n\n### 8. Go\n```go\npackage main\nimport \"fmt\"\n\nfunc main() {\n    fmt.Println(\"Hello, World!\")\n}\n```\n\n### 9. Rust\n```rust\nfn main() {\n    println!(\"Hello, World!\");\n}\n```\n\n### 10. Ruby\n```ruby\ndef greet(name)\n  \"Hello, #{name}!\"\nend\n\nputs greet(\"World\")\n```\n\n### 11. PHP\n```php\n<?php\necho \"Hello, World!\";\n?>\n```\n\n### 12. Swift\n```swift\nprint(\"Hello, World!\")\n```\n\n### 13. Kotlin\n```kotlin\nfun main() {\n    println(\"Hello, World!\")\n}\n```\n\n### 14. HTML\n```html\n<!DOCTYPE html>\n<html>\n  <body>\n    <h1>Hello, World!</h1>\n  </body>\n</html>\n```\n\n### 15. CSS\n```css\nbody {\n    background-color: #f0f0f0;\n    font-family: Arial, sans-serif;\n}\n```\n\n### 16. SQL\n```sql\nSELECT * FROM users WHERE active = true;\n```\n\n### 17. Bash\n```bash\n#!/bin/bash\necho \"Hello, World!\"\n```\n\n### 18. JSON\n```json\n{\n  \"message\": \"Hello, World!\",\n  \"status\": \"success\"\n}\n```\n\n### 19. YAML\n```yaml\nmessage: Hello, World!\nstatus: success\n```\n\n### 20. XML\n```xml\n<root>\n  <message>Hello, World!</message>\n</root>\n```\n\n### 21. Diff\n```diff\n- console.log(\"Old\");\n+ console.log(\"New\");\n```\n\n### 22. Markdown\n```markdown\n# Heading\n**Bold Text**\n```\n\n### 23. Lua\n```lua\nprint(\"Hello, World!\")\n```\n\n### 24. Perl\n```perl\nprint \"Hello, World!\\n\";\n```\n\n### 25. R\n```r\nprint(\"Hello, World!\")\n```\n\n### 26. Scala\n```scala\nobject Main extends App {\n  println(\"Hello, World!\")\n}\n```\n\n### 27. Haskell\n```haskell\nmain :: IO ()\nmain = putStrLn \"Hello, World!\"\n```\n\n### 28. Makefile\n```makefile\nall:\n\techo \"Hello, World!\"\n```\n   \n\n---\n## 🌐 Browser Compatibility Matrix\n\n| Browser | Direct Save (File System Access API) | IndexedDB Recovery (`file://`) | LocalStorage (`file://`) |\n| :--- | :--- | :--- | :--- |\n| **Google Chrome** | ✅ Yes | ✅ Yes (Per file path) | ✅ Yes |\n| **Microsoft Edge** | ✅ Yes | ✅ Yes (Per file path) | ✅ Yes |\n| **Mozilla Firefox** | ❌ Uses download fallback | ✅ Yes (Per profile) | ✅ Yes |\n| **Apple Safari** | ❌ Uses download fallback | ✅ Yes (Per file URL) | ✅ Yes |\n\n---\n\n## 📄 License & Source\n\nDistributed under the MIT License. Upstream source available at `https://github.com/cyberagency/wiki`.\n",
       "tags": [
         "Howto"
       ],
       "created": "2026-08-03T10:45:01.929Z",
-      "modified": "2026-08-03T19:08:03.582Z"
+      "modified": "2026-08-04T12:21:15.877Z"
     }
   ]
 }
   </script>
 
+<!-- Bundled Embedded Prism.js Highlighting Engine -->
+  <script>
+    var Prism = (function () {
+      var Prism = {
+        languages: {},
+        highlightAllUnder: function(container) {
+          var elements = container.querySelectorAll('code[class*="language-"], [class*="language-"] code');
+          for (var i = 0, element; element = elements[i++];) {
+            Prism.highlightElement(element);
+          }
+        },
+        highlightElement: function(element) {
+          var match = element.className.match(/(?:^|\s)language-([\w-]+)(?=$|\s)/i);
+          var lang = match ? match[1].toLowerCase() : '';
+          var grammar = Prism.languages[lang] || Prism.languages.clike;
+          if (!grammar) return;
+
+          var parent = element.parentNode;
+          if (parent && parent.nodeName.toLowerCase() === 'pre') {
+            parent.className = 'language-' + (lang || 'clike');
+          }
+          var code = element.textContent;
+          element.innerHTML = Prism.highlight(code, grammar, lang || 'clike');
+        },
+        highlight: function(text, grammar, language) {
+          var tokens = Prism.tokenize(text, grammar);
+          return Prism.Token.stringify(Prism.util.encode(tokens), language);
+        },
+        tokenize: function(text, grammar) {
+          var strArr = [text];
+          for (var token in grammar) {
+            if (!grammar.hasOwnProperty(token) || !grammar[token]) continue;
+            var patterns = grammar[token];
+            patterns = Array.isArray(patterns) ? patterns : [patterns];
+            for (var j = 0; j < patterns.length; ++j) {
+              var pb = patterns[j], inside = pb.inside, lookbehind = !!pb.lookbehind, greedy = !!pb.greedy;
+              var pattern = pb.pattern || pb;
+              for (var i = 0; i < strArr.length; ++i) {
+                var str = strArr[i];
+                if (typeof str === 'string') {
+                  var match = pattern.exec(str);
+                  if (match) {
+                    var from = match.index + (lookbehind && match[1] ? match[1].length : 0);
+                    var matchStr = match[0].slice(lookbehind && match[1] ? match[1].length : 0);
+                    var to = from + matchStr.length;
+                    var before = str.slice(0, from), after = str.slice(to);
+                    var args = [i, 1];
+                    if (before) args.push(before);
+                    args.push(new Prism.Token(token, inside ? Prism.tokenize(matchStr, inside) : matchStr, pb.alias));
+                    if (after) args.push(after);
+                    Array.prototype.splice.apply(strArr, args);
+                  }
+                }
+              }
+            }
+          }
+          return strArr;
+        },
+        util: {
+          encode: function(tokens) {
+            if (tokens instanceof Prism.Token) {
+              return new Prism.Token(tokens.type, Prism.util.encode(tokens.content), tokens.alias);
+            } else if (Array.isArray(tokens)) {
+              return tokens.map(Prism.util.encode);
+            } else {
+              return tokens.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/\u00a0/g, ' ');
+            }
+          }
+        },
+        Token: function(type, content, alias) {
+          this.type = type; this.content = content; this.alias = alias;
+        }
+      };
+
+      Prism.Token.stringify = function(o, language) {
+        if (typeof o === 'string') return o;
+        if (Array.isArray(o)) return o.map(function(e) { return Prism.Token.stringify(e, language); }).join('');
+        var tag = 'span', classes = ['token', o.type];
+        if (o.alias) classes.push(o.alias);
+        return '<' + tag + ' class="' + classes.join(' ') + '">' + Prism.Token.stringify(o.content, language) + '</' + tag + '>';
+      };
+
+      Prism.languages.clike = {
+        'comment': [ { pattern: /(^|[^\\])\/\*[\s\S]*?(?:\*\/|$)/, lookbehind: true }, { pattern: /(^|[^\\:])\/\/.*/, lookbehind: true } ],
+        'string': { pattern: /(["'])(?:\\(?:\r\n|[\s\S])|(?!\1)[^\\\r\n])*\1/, greedy: true },
+        'keyword': /\b(?:if|else|while|do|for|return|in|instanceof|function|new|try|throw|catch|finally|null|break|continue|async|await|class|const|let|var|export|import|from|default|extends)\b/,
+        'boolean': /\b(?:true|false)\b/,
+        'function': /\b\w+(?=\()/i,
+        'number': /\b0x[\da-f]+\b|\b\d+(?:\.\d+)?(?:e[+-]?\d+)?/i,
+        'operator': /[<>]=?|[!=]=?=?|--?|\+\+?|&&?|\|\|?|[?*\/%^~]/,
+        'punctuation': /[{}[\];(),.:]/
+      };
+
+      Prism.languages.javascript = Object.assign({}, Prism.languages.clike);
+      Prism.languages.js = Prism.languages.javascript;
+      Prism.languages.ts = Prism.languages.javascript;
+      Prism.languages.typescript = Prism.languages.javascript;
+
+      /* C Language */
+      Prism.languages.c = Object.assign({}, Prism.languages.clike, {
+        'keyword': /\b(?:asm|auto|break|case|char|const|continue|default|do|double|else|enum|extern|float|for|goto|if|inline|int|long|register|restrict|return|short|signed|sizeof|static|struct|switch|typedef|union|unsigned|void|volatile|while)\b/,
+        'operator': />>=?|<<=?|->|\+\+|--|&&|\|\||[?:~^&|*\/%+-]=?/
+      });
+
+      /* C++ Language */
+      Prism.languages.cpp = Object.assign({}, Prism.languages.c, {
+        'keyword': /\b(?:alignas|alignof|and|and_eq|asm|auto|bitand|bitor|bool|break|case|catch|char|char16_t|char32_t|class|compl|const|constexpr|const_cast|continue|decltype|default|delete|do|double|dynamic_cast|else|enum|explicit|export|extern|false|float|for|friend|goto|if|inline|int|long|mutable|namespace|new|noexcept|not|not_eq|nullptr|operator|or|or_eq|private|protected|public|register|reinterpret_cast|return|short|signed|sizeof|static|static_assert|static_cast|struct|switch|template|this|thread_local|throw|true|try|typedef|typeid|typename|union|unsigned|using|virtual|void|volatile|wchar_t|while|xor|xor_eq)\b/
+      });
+
+      /* Java Language */
+      Prism.languages.java = Object.assign({}, Prism.languages.clike, {
+        'keyword': /\b(?:abstract|assert|boolean|break|byte|case|catch|char|class|const|continue|default|do|double|else|enum|extends|final|finally|float|for|goto|if|implements|import|instanceof|int|interface|long|native|new|package|private|protected|public|return|short|static|strictfp|super|switch|synchronized|this|throw|throws|transient|try|void|volatile|while|yield|record|var|sealed|non-sealed)\b/,
+        'number': /\b0b[01_]+|\b0x[\da-f_]+|\b\d[\d_]*(?:\.\d[\d_]*)?(?:e[+-]?\d[\d_]*)?[fld]?/i
+      });
+
+      /* C# Language */
+      Prism.languages.csharp = Object.assign({}, Prism.languages.clike, {
+        'keyword': /\b(?:abstract|as|base|bool|break|byte|case|catch|char|checked|class|const|continue|decimal|default|delegate|do|double|else|enum|event|explicit|extern|false|finally|fixed|float|for|foreach|goto|if|implicit|in|int|interface|internal|is|lock|long|namespace|new|null|object|operator|out|override|params|private|protected|public|readonly|ref|return|sbyte|sealed|short|sizeof|stackalloc|static|string|struct|switch|this|throw|true|try|typeof|uint|ulong|unchecked|unsafe|ushort|using|virtual|void|volatile|while|async|await|get|set|init|value|yield)\b/
+      });
+      Prism.languages.cs = Prism.languages.csharp;
+
+      Prism.languages.markup = {
+        'comment': /<!--[\s\S]*?-->/,
+        'tag': { pattern: /<\/?(?!\d)[^\s>\/=$<%]+(?:\s(?:\s*[^%\s>\/=]+(?:\s*=\s*(?:"[^"]*"|'[^']*'|[^\s'">=]+))?)*)?\s*\/?>/i,
+          inside: { 'tag': { pattern: /^<\/?[^\s>\/]+/i, inside: { 'punctuation': /^<\/?/ } }, 'attr-value': /=.*/, 'punctuation': /\/?>/ }
+        }
+      };
+      Prism.languages.html = Prism.languages.markup;
+      Prism.languages.xml = Prism.languages.markup;
+
+      Prism.languages.css = {
+        'comment': /\/\*[\s\S]*?\*\//,
+        'property': /[-_a-z\xA0-\uFFFF][-\w\xA0-\uFFFF]*(?=\s*:)/i,
+        'string': /(["'])(?:\\(?:\r\n|[\s\S])|(?!\1)[^\\\r\n])*\1/,
+        'punctuation': /[(){};:]/
+      };
+
+      Prism.languages.python = {
+        'comment': { pattern: /(^|[^\\])#.*/, lookbehind: true },
+        'string': /(?:[rb]|rf|fr)?(?:"""[\s\S]*?"""|'''[\s\S]*?'''|"(?:\\.|[^"\\])*"|'(?:\\.|[^'\\])*')/i,
+        'keyword': /\b(?:and|as|assert|async|await|break|class|continue|def|del|elif|else|except|finally|for|from|global|if|import|in|is|lambda|not|or|pass|print|raise|return|try|while|with|yield)\b/,
+        'boolean': /\b(?:True|False|None)\b/,
+        'number': /\b0x[\da-f]+\b|(?:\b\d+(?:\.\d*)?|\.\d+)(?:e[+-]?\d+)?/i,
+        'punctuation': /[{}[\];(),.:]/
+      };
+      Prism.languages.py = Prism.languages.python;
+
+      Prism.languages.bash = {
+        'comment': { pattern: /(^|[^"{\\$])#.*/, lookbehind: true },
+        'string': /(["'])(?:\\(?:\r\n|[\s\S])|(?!\1)[^\\\r\n])*\1/,
+        'variable': /\$([a-zA-Z_]\w*|{[^}]+}|\d+)/,
+        'keyword': /\b(?:if|then|else|elif|fi|for|while|until|do|done|in|case|esac|function|return|local|export|alias)\b/
+      };
+      Prism.languages.sh = Prism.languages.bash;
+      Prism.languages.shell = Prism.languages.bash;
+
+      Prism.languages.json = {
+        'property': /(["'])(?:\\(?:\r\n|[\s\S])|(?!\1)[^\\\r\n])*\1(?=\s*:)/,
+        'string': /(["'])(?:\\(?:\r\n|[\s\S])|(?!\1)[^\\\r\n])*\1/,
+        'number': /-?\b\d+(?:\.\d+)?\b/,
+        'punctuation': /[{}[\],:]/,
+        'boolean': /\b(?:true|false)\b/
+      };
+
+      Prism.languages.sql = {
+        'comment': { pattern: /(^|[^\\:])(?:--.*|\/\*[\s\S]*?\*\/)/, lookbehind: true },
+        'string': /(["'])(?:\\(?:\r\n|[\s\S])|(?!\1)[^\\\r\n])*\1/,
+        'keyword': /\b(?:SELECT|INSERT|UPDATE|DELETE|FROM|WHERE|JOIN|LEFT|RIGHT|INNER|OUTER|ON|GROUP|BY|HAVING|ORDER|LIMIT|CREATE|DROP|ALTER|TABLE|DATABASE|INTO|VALUES|SET|AND|OR|NOT|IN|IS|NULL|LIKE)\b/i
+      };
+
+      return Prism;
+    })();
+  </script>
+
   <!-- Bundled Markdown Engine -->
   <script>
-    // Markdown content is Unicode-aware by design.
-// JavaScript strings are used throughout the parser, so multilingual Markdown
-// text (including CJK, Cyrillic, Greek, Arabic, Hebrew, Devanagari, Thai, etc.)
-// is preserved and rendered without language-specific restrictions.
-const WikiMarkdown = {
+    const WikiMarkdown = {
       escapeHtml(str) {
         return str.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
                   .replace(/"/g, '&quot;').replace(/'/g, '&#039;');
@@ -737,12 +1156,14 @@ const WikiMarkdown = {
         if (!md) return '';
         let html = md;
         
-        // Fenced code blocks
+        // Fenced code blocks with Prism language tags
         html = html.replace(/^```(\w*)\n([\s\S]*?)^```/gm, (_, lang, code) => {
-          return `<pre><code class="language-${this.escapeHtml(lang)}">${this.escapeHtml(code.trim())}</code></pre>`;
+          const l = lang ? lang.toLowerCase().trim() : '';
+          const langClass = l ? ` language-${this.escapeHtml(l)}` : '';
+          return `<pre class="${langClass.trim()}"><code class="${langClass.trim()}">${this.escapeHtml(code.trim())}</code></pre>`;
         });
 
-        // Tables parsing fix
+        // Tables parsing
         html = html.replace(/((?:^\|.+\|[ \t]*\n)+)/gm, (match) => {
           const rows = match.trim().split('\n').map(r => r.split('|').slice(1, -1).map(c => c.trim()));
           if (rows.length < 2) return match;
@@ -771,7 +1192,6 @@ const WikiMarkdown = {
         html = html.replace(/^\> (.*$)/gim, '<blockquote>$1</blockquote>');
         html = html.replace(/^---+$/gm, '<hr>');
 
-        // GitHub Markdown List Parser (groups lists into <ul>/<ol> and handles nested indentations)
         function parseLists(text) {
           const lines = text.split('\n');
           let result = [];
@@ -846,7 +1266,7 @@ const WikiMarkdown = {
         filterByTag: 'Filter by Tag', editPage: 'Edit Page', delete: 'Delete', cancel: 'Cancel',
         savePage: 'Save Page (Ctrl+S)', version: 'Single-File Portable Wiki v1.0.0',
         pageTitle: 'Page Title', tagsPlaceholder: 'tags, comma, separated', writeMarkdown: 'Write Markdown here...',
-                generalSettings: 'General', generalSettingsNote: 'Basic wiki identity and startup behavior.',
+        generalSettings: 'General', generalSettingsNote: 'Basic wiki identity and startup behavior.',
         layoutSettings: 'Layout & Navigation', sidebarVisible: 'Show Sidebar', sidebarVisibleHelp: 'Display the sidebar when the wiki opens',
         startupPage: 'Page to Display on Load', defaultSort: 'Default Sidebar Sorting', defaultTagFilter: 'Default Tag Filter on Load',
         titleSettings: 'Wiki Title Styling', titleSettingsNote: 'These settings control the title in the top header. Markdown headings are controlled separately below.',
@@ -869,96 +1289,6 @@ const WikiMarkdown = {
         preview: 'Preview', previewIntro: 'The controls below update the interface immediately.',
         previewButton: 'Preview Button', previewBadge: 'Preview Badge', saveOptions: 'Save Options',
         saveImportTitle: 'Save, Export & Import Wiki', close: 'Close', lastModified: 'Last modified'
-      },
-      fr: {
-        themeOptions: '🌓 Thème & options', saveImport: '💾 Enregistrer / Importer', newPage: '+ Nouvelle page',
-        pages: 'PAGES', alphabetical: 'Alphabétique', recentlyModified: 'Modifiées récemment', recentlyCreated: 'Créées récemment',
-        filterByTag: 'Filtrer par étiquette', editPage: 'Modifier la page', delete: 'Supprimer', cancel: 'Annuler',
-        savePage: 'Enregistrer la page (Ctrl+S)', version: 'Wiki portable v3.0',
-        pageTitle: 'Titre de la page', tagsPlaceholder: 'étiquettes, séparées par des virgules', writeMarkdown: 'Écrivez le Markdown ici...',
-                generalSettings: 'Général', generalSettingsNote: 'Identité du wiki et comportement au démarrage.',
-        layoutSettings: 'Mise en page & navigation', sidebarVisible: 'Afficher la barre latérale', sidebarVisibleHelp: 'Afficher la barre latérale à l’ouverture du wiki',
-        startupPage: 'Page à afficher au chargement', defaultSort: 'Tri par défaut de la barre latérale', defaultTagFilter: 'Filtre de tag par défaut au chargement',
-        titleSettings: 'Style du titre du wiki', titleSettingsNote: 'Ces réglages contrôlent le titre de l’en-tête. Les titres Markdown sont réglés séparément.',
-        titleColor: 'Couleur du titre', titleFont: 'Police du titre', titleSize: 'Taille du titre',
-        sidebarSettings: 'Style de la barre latérale', sidebarColor: 'Couleur de la barre latérale', sidebarFont: 'Police de la barre latérale',
-        pageSettings: 'Style Markdown / pages', pageColor: 'Couleur du texte et des titres', pageFont: 'Police des pages / Markdown',
-        interfaceColors: 'Couleurs de l’interface', editorSettings: 'Éditeur', editorTabs: 'Onglets de l’éditeur', enabled: 'Activés', disabled: 'Désactivés',
-        updateSettings: 'Mises à jour', updateSettingsNote: 'Configurez facultativement un dépôt GitHub public. Le wiki vérifie la dernière version à l’ouverture des réglages.',
-        githubRepo: 'Dépôt GitHub', currentVersion: 'Version actuelle', checkForUpdates: 'Vérifier les mises à jour',
-        updateNotChecked: 'Vérification des mises à jour non effectuée.', updateChecking: 'Vérification de la dernière version sur GitHub…',
-        updateCurrent: 'Vous utilisez la dernière version ({version}).', updateAvailable: 'Une nouvelle version ({version}) est disponible.',
-        updateUnavailable: 'La vérification GitHub est indisponible ou le dépôt n’est pas configuré.',
-        editorMarkdownTab: 'Markdown', editorPreviewTab: 'Aperçu',
-        themeOptionsTitle: 'Thème & options', themeOptionsIntro: 'Personnalisez l’apparence, la langue, le titre et la mise en page.',
-        wikiTitle: 'Titre du wiki', language: 'Langue', theme: 'Thème', system: 'Système', light: 'Clair', dark: 'Sombre',
-        contentWidth: 'Largeur maximale du contenu', contentPadY: 'Espacement vertical du contenu', sidebarWidth: 'Largeur de la barre latérale', headerHeight: 'Hauteur de l’en-tête',
-        buttonSize: 'Taille des boutons', small: 'Petite', medium: 'Moyenne', large: 'Grande', cornerRadius: 'Rayon des coins',
-        colorAccent: 'Couleur d\'accentuation (Principal)', colorAccentHover: 'Accentuation au survol', colorBtnBg: 'Fond des boutons par défaut',
-        colorBtnHover: 'Bouton par défaut au survol', colorTitle: 'Couleur des titres',
-        preview: 'Aperçu', previewIntro: 'Mise à jour immédiate.',
-        previewButton: 'Bouton d’aperçu', previewBadge: 'Badge d’aperçu', saveOptions: 'Enregistrer les options',
-        saveImportTitle: 'Enregistrer, exporter & importer', close: 'Fermer', lastModified: 'Dernière modification'
-      },
-      nl: {
-        themeOptions: '🌓 Thema & opties', saveImport: '💾 Opslaan / Importeren', newPage: '+ Nieuwe pagina',
-        pages: 'PAGINA’S', alphabetical: 'Alfabetisch', recentlyModified: 'Recent gewijzigd', recentlyCreated: 'Recent aangemaakt',
-        filterByTag: 'Filter op tag', editPage: 'Pagina bewerken', delete: 'Verwijderen', cancel: 'Annuleren',
-        savePage: 'Pagina opslaan (Ctrl+S)', version: 'Draagbare wiki v3.0',
-        pageTitle: 'Paginatitel', tagsPlaceholder: 'tags, gescheiden door komma’s', writeMarkdown: 'Schrijf hier Markdown...',
-                generalSettings: 'Algemeen', generalSettingsNote: 'Basisidentiteit en opstartgedrag van de wiki.',
-        layoutSettings: 'Indeling & navigatie', sidebarVisible: 'Zijbalk tonen', sidebarVisibleHelp: 'De zijbalk tonen wanneer de wiki opent',
-        startupPage: 'Pagina bij laden weergeven', defaultSort: 'Standaard sortering zijbalk', defaultTagFilter: 'Standaard tagfilter bij laden',
-        titleSettings: 'Stijl van wikititel', titleSettingsNote: 'Deze instellingen bepalen de titel in de kop. Markdown-koppen worden afzonderlijk ingesteld.',
-        titleColor: 'Titelkleur', titleFont: 'Titelfont', titleSize: 'Titelgrootte',
-        sidebarSettings: 'Stijl van zijbalk', sidebarColor: 'Kleur zijbalk', sidebarFont: 'Lettertype zijbalk',
-        pageSettings: 'Markdown / paginastijl', pageColor: 'Kleur van tekst en koppen', pageFont: 'Lettertype pagina / Markdown',
-        interfaceColors: 'Interfacekleuren', editorSettings: 'Editor', editorTabs: 'Editor-tabbladen', enabled: 'Ingeschakeld', disabled: 'Uitgeschakeld',
-        updateSettings: 'Updates', updateSettingsNote: 'Configureer optioneel een openbare GitHub-repository. De wiki controleert de nieuwste versie wanneer de instellingen worden geopend.',
-        githubRepo: 'GitHub-repository', currentVersion: 'Huidige versie', checkForUpdates: 'Controleren op updates',
-        updateNotChecked: 'Updatecontrole nog niet uitgevoerd.', updateChecking: 'Nieuwste versie op GitHub controleren…',
-        updateCurrent: 'Je gebruikt de nieuwste versie ({version}).', updateAvailable: 'Een nieuwere versie ({version}) is beschikbaar.',
-        updateUnavailable: 'GitHub-updatecontrole is niet beschikbaar of de repository is niet geconfigureerd.',
-        editorMarkdownTab: 'Markdown', editorPreviewTab: 'Voorbeeld',
-        themeOptionsTitle: 'Thema & opties', themeOptionsIntro: 'Pas het uiterlijk, de taal, de titel en de indeling aan.',
-        wikiTitle: 'Wikititel', language: 'Taal', theme: 'Thema', system: 'Systeem', light: 'Licht', dark: 'Donker',
-        contentWidth: 'Maximale inhoudsbreedte', contentPadY: 'Verticale inhoudsopname', sidebarWidth: 'Breedte zijbalk', headerHeight: 'Hoogte koptekst',
-        buttonSize: 'Knopgrootte', small: 'Klein', medium: 'Gemiddeld', large: 'Groot', cornerRadius: 'Hoekradius',
-        colorAccent: 'Accentkleur (Primair)', colorAccentHover: 'Accent bij hover', colorBtnBg: 'Standaard knopachtergrond',
-        colorBtnHover: 'Standaard knop bij hover', colorTitle: 'Koptekstkleur',
-        preview: 'Voorbeeld', previewIntro: 'Onmiddellijke bijwerking.',
-        previewButton: 'Voorbeeldknop', previewBadge: 'Voorbeeldbadge', saveOptions: 'Opties opslaan',
-        saveImportTitle: 'Wiki opslaan, exporteren & importeren', close: 'Sluiten', lastModified: 'Laatst gewijzigd'
-      },
-      de: {
-        themeOptions: '🌓 Design & Optionen', saveImport: '💾 Speichern / Importieren', newPage: '+ Neue Seite',
-        pages: 'SEITEN', alphabetical: 'Alphabetisch', recentlyModified: 'Zuletzt geändert', recentlyCreated: 'Zuletzt erstellt',
-        filterByTag: 'Nach Tag filtern', editPage: 'Seite bearbeiten', delete: 'Löschen', cancel: 'Abbrechen',
-        savePage: 'Seite speichern (Strg+S)', version: 'Portable Wiki v3.0',
-        pageTitle: 'Seitentitel', tagsPlaceholder: 'Tags, durch Kommas getrennt', writeMarkdown: 'Markdown hier schreiben...',
-                generalSettings: 'Allgemein', generalSettingsNote: 'Grundlegende Wiki-Identität und Startverhalten.',
-        layoutSettings: 'Layout & Navigation', sidebarVisible: 'Seitenleiste anzeigen', sidebarVisibleHelp: 'Seitenleiste beim Öffnen des Wikis anzeigen',
-        startupPage: 'Seite beim Laden anzeigen', defaultSort: 'Standard-Sortierung der Seitenleiste', defaultTagFilter: 'Standard-Tagfilter beim Laden',
-        titleSettings: 'Stil des Wiki-Titels', titleSettingsNote: 'Diese Einstellungen steuern den Titel in der Kopfzeile. Markdown-Überschriften werden separat gesteuert.',
-        titleColor: 'Titelfarbe', titleFont: 'Titelschrift', titleSize: 'Titelgröße',
-        sidebarSettings: 'Seitenleisten-Stil', sidebarColor: 'Farbe der Seitenleiste', sidebarFont: 'Schrift der Seitenleiste',
-        pageSettings: 'Markdown- / Seitenstil', pageColor: 'Text- und Überschriftenfarbe', pageFont: 'Seiten- / Markdown-Schrift',
-        interfaceColors: 'Interface-Farben', editorSettings: 'Editor', editorTabs: 'Editor-Tabs', enabled: 'Aktiviert', disabled: 'Deaktiviert',
-        updateSettings: 'Updates', updateSettingsNote: 'Optional ein öffentliches GitHub-Repository konfigurieren. Das Wiki prüft beim Öffnen der Einstellungen die neueste Version.',
-        githubRepo: 'GitHub-Repository', currentVersion: 'Aktuelle Version', checkForUpdates: 'Nach Updates suchen',
-        updateNotChecked: 'Updateprüfung noch nicht durchgeführt.', updateChecking: 'Neueste Version auf GitHub wird geprüft…',
-        updateCurrent: 'Du verwendest die neueste Version ({version}).', updateAvailable: 'Eine neuere Version ({version}) ist verfügbar.',
-        updateUnavailable: 'Die GitHub-Updateprüfung ist nicht verfügbar oder das Repository ist nicht konfiguriert.',
-        editorMarkdownTab: 'Markdown', editorPreviewTab: 'Vorschau',
-        themeOptionsTitle: 'Design & Optionen', themeOptionsIntro: 'Passen Sie Erscheinungsbild, Sprache, Titel und Layout an.',
-        wikiTitle: 'Wiki-Titel', language: 'Sprache', theme: 'Design', system: 'System', light: 'Hell', dark: 'Dunkel',
-        contentWidth: 'Maximale Inhaltsbreite', contentPadY: 'Vertikaler Inhaltsabstand', sidebarWidth: 'Breite der Seitenleiste', headerHeight: 'Höhe der Kopfzeile',
-        buttonSize: 'Schaltflächengröße', small: 'Klein', medium: 'Mittel', large: 'Groß', cornerRadius: 'Eckenradius',
-        colorAccent: 'Akzentfarbe (Primär)', colorAccentHover: 'Akzent beim Hover', colorBtnBg: 'Standard-Schaltflächenhintergrund',
-        colorBtnHover: 'Standard-Schaltfläche beim Hover', colorTitle: 'Titel-Farbe',
-        preview: 'Vorschau', previewIntro: 'Sofortige Aktualisierung.',
-        previewButton: 'Vorschau-Schaltfläche', previewBadge: 'Vorschau-Badge', saveOptions: 'Optionen speichern',
-        saveImportTitle: 'Wiki speichern, exportieren & importieren', close: 'Schließen', lastModified: 'Zuletzt geändert'
       }
     };
     function wikiTranslate(key) {
@@ -1177,6 +1507,10 @@ const WikiMarkdown = {
         const viewer = document.getElementById('markdown-viewer');
         viewer.innerHTML = WikiMarkdown.parse(page.content);
 
+        if (typeof Prism !== 'undefined') {
+          Prism.highlightAllUnder(viewer);
+        }
+
         viewer.querySelectorAll('input[type="checkbox"]').forEach((chk, idx) => {
           chk.removeAttribute('disabled');
           chk.onchange = () => toggleTaskListItem(page.id, idx, chk.checked);
@@ -1234,7 +1568,11 @@ const WikiMarkdown = {
 
       function updateEditorPreview() {
         const md = document.getElementById('editor-textarea').value;
-        document.getElementById('editor-preview').innerHTML = WikiMarkdown.parse(md);
+        const preview = document.getElementById('editor-preview');
+        preview.innerHTML = WikiMarkdown.parse(md);
+        if (typeof Prism !== 'undefined') {
+          Prism.highlightAllUnder(preview);
+        }
       }
 
       function createNewPage(initialTitle = "New Page") {
@@ -1608,193 +1946,140 @@ const WikiMarkdown = {
 
       function applyEditorTabMode() {
         const enabled = (wikiData.settings && wikiData.settings.editorTabs) !== 'disabled';
-        const tabs = document.getElementById('editor-tabs');
-        if (tabs) tabs.style.display = enabled ? 'flex' : 'none';
-        if (!enabled) {
-          document.getElementById('editor-markdown-pane').classList.add('active');
-          document.getElementById('editor-preview-pane').classList.add('active');
+        const tabContainer = document.getElementById('editor-tabs');
+        if (tabContainer) tabContainer.style.display = enabled ? 'flex' : 'none';
+      }
+
+      function switchEditorTab(tabName) {
+        document.querySelectorAll('.editor-tab').forEach(tab => {
+          tab.classList.toggle('active', tab.dataset.editorTab === tabName);
+        });
+        const mdPane = document.getElementById('editor-markdown-pane');
+        const prevPane = document.getElementById('editor-preview-pane');
+        if (tabName === 'markdown') {
+          mdPane.classList.add('active');
+          prevPane.classList.remove('active');
         } else {
-          const isPreviewActive = document.querySelector('.editor-tab[data-editor-tab="preview"]')?.classList.contains('active');
-          document.getElementById('editor-markdown-pane').classList.toggle('active', !isPreviewActive);
-          document.getElementById('editor-preview-pane').classList.toggle('active', !!isPreviewActive);
+          mdPane.classList.remove('active');
+          prevPane.classList.add('active');
+          updateEditorPreview();
         }
       }
 
-      function switchEditorTab(tab) {
-        document.querySelectorAll('.editor-tab').forEach(btn => btn.classList.toggle('active', btn.dataset.editorTab === tab));
-        document.getElementById('editor-markdown-pane').classList.toggle('active', tab === 'markdown');
-        document.getElementById('editor-preview-pane').classList.toggle('active', tab === 'preview');
-      }
-
-      function previewSettings() {
-        const previous = JSON.parse(JSON.stringify(wikiData.settings || {}));
-        const previousTitle = wikiData.wiki.title;
-        const next = readSettingsForm();
-        wikiData.settings = next;
-        wikiData.wiki.title = document.getElementById('setting-wiki-title').value.trim() || 'Markdown Wiki';
-        applyWikiSettings(true);
-        applyWikiLanguage();
-        document.getElementById('wiki-header-title').textContent = wikiData.wiki.title;
-        wikiData.settings._previousPreview = previous;
-        wikiData.settings._previousTitle = previousTitle;
-      }
-
       function openSettingsPage() {
-        window.location.hash = 'settings';
         document.getElementById('view-mode-container').style.display = 'none';
         document.getElementById('editor-container').classList.remove('active');
         document.getElementById('settings-page').classList.add('active');
         populateSettingsForm();
-        applyWikiLanguage();
-        renderSidebar();
-        setTimeout(checkForUpdates, 50);
-      }
-
-      function cancelSettings() {
-        const previous = wikiData.settings && wikiData.settings._previousPreview;
-        const previousTitle = wikiData.settings && wikiData.settings._previousTitle;
-        if (previous) wikiData.settings = previous;
-        if (previous) {
-          wikiData.settings = previous;
-          applyWikiSettings(false);
-          applyWikiLanguage();
-          if (previousTitle) wikiData.wiki.title = previousTitle;
-          document.getElementById('wiki-header-title').textContent = wikiData.wiki.title;
-        }
-        document.getElementById('settings-page').classList.remove('active');
-        openPage(activePageId || (wikiData.pages[0] && wikiData.pages[0].id));
-      }
-
-      function saveSettings() {
-        wikiData.settings = readSettingsForm();
-        wikiData.wiki.title = document.getElementById('setting-wiki-title').value.trim() || 'Markdown Wiki';
-        delete wikiData.settings._previousPreview;
-        window.wikiData = wikiData;
-        applyWikiSettings(false);
-        applyWikiLanguage();
-        document.getElementById('wiki-header-title').textContent = wikiData.wiki.title;
-        markModified();
-        document.getElementById('settings-page').classList.remove('active');
-        openPage(activePageId || (wikiData.pages[0] && wikiData.pages[0].id));
-      }
-
-      function normalizeVersion(v) {
-        const m = String(v || '').match(/(\d+)(?:\.(\d+))?(?:\.(\d+))?(?:[-+].*)?$/);
-        return m ? [Number(m[1]), Number(m[2] || 0), Number(m[3] || 0)] : [0,0,0];
-      }
-
-      function compareVersions(a, b) {
-        const av = normalizeVersion(a), bv = normalizeVersion(b);
-        for (let i = 0; i < 3; i++) if (av[i] !== bv[i]) return av[i] - bv[i];
-        return 0;
-      }
-
-      async function checkForUpdates() {
-        const status = document.getElementById('update-status');
-        if (!status) return;
-        const repo = (wikiData.settings.githubRepo || 'https://github.com/cyberagency/wiki').trim().replace(/\/$/, '');
-        if (!repo) {
-          status.textContent = wikiTranslate('updateUnavailable');
-          status.className = 'update-status warning';
-          return;
-        }
-        const match = repo.match(/github\.com\/([^/]+)\/([^/#?]+)/i);
-        if (!match) {
-          status.textContent = wikiTranslate('updateUnavailable');
-          status.className = 'update-status warning';
-          return;
-        }
-        status.textContent = wikiTranslate('updateChecking');
-        status.className = 'update-status';
-        try {
-          const response = await fetch(`https://api.github.com/repos/${encodeURIComponent(match[1])}/${encodeURIComponent(match[2])}/releases/latest`, {
-            headers: { 'Accept': 'application/vnd.github+json' },
-            cache: 'no-store'
-          });
-          if (!response.ok) throw new Error(`GitHub HTTP ${response.status}`);
-          const release = await response.json();
-          const latest = String(release.tag_name || release.name || '').replace(/^v/i, '');
-          const current = wikiData.settings.currentVersion || '1.0.0';
-          if (!latest) throw new Error('No release version found');
-          if (compareVersions(latest, current) > 0) {
-            status.innerHTML = `${wikiTranslate('updateAvailable').replace('{version}', `<strong>${latest}</strong>`)} <a href="${release.html_url || repo}" target="_blank" rel="noopener noreferrer">View release</a>`;
-            status.className = 'update-status success';
-          } else {
-            status.textContent = wikiTranslate('updateCurrent').replace('{version}', current);
-            status.className = 'update-status success';
-          }
-        } catch (err) {
-          console.warn('GitHub update check failed:', err);
-          status.textContent = wikiTranslate('updateUnavailable');
-          status.className = 'update-status warning';
-        }
       }
 
       function setupEventListeners() {
-        document.getElementById('btn-new-page').onclick = () => createNewPage("New Page");
+        document.getElementById('search-input').addEventListener('input', () => renderSidebar());
+        document.getElementById('sort-select').addEventListener('change', () => renderSidebar());
+
+        document.getElementById('btn-new-page').onclick = () => createNewPage();
         document.getElementById('btn-edit-page').onclick = () => {
           const page = getPageById(activePageId);
           if (page) openEditor(page);
         };
         document.getElementById('btn-delete-page').onclick = () => {
-          if (!confirm(`Delete page "${getPageById(activePageId)?.title}"?`)) return;
-          wikiData.pages = wikiData.pages.filter(p => p.id !== activePageId);
-          markModified();
-          if (wikiData.pages.length > 0) openPage(wikiData.pages[0].id);
-          else createNewPage("Home");
+          if (wikiData.pages.length <= 1) {
+            alert('Cannot delete the only remaining page.');
+            return;
+          }
+          if (confirm('Are you sure you want to delete this page?')) {
+            wikiData.pages = wikiData.pages.filter(p => p.id !== activePageId);
+            const nextPage = wikiData.pages[0];
+            activePageId = nextPage.id;
+            markModified(null);
+            openPage(activePageId);
+          }
         };
 
-        document.querySelectorAll('.editor-tab').forEach(btn => {
-          btn.addEventListener('click', () => switchEditorTab(btn.dataset.editorTab));
-        });
-
-        document.getElementById('btn-editor-cancel').onclick = () => openPage(activePageId);
-        document.getElementById('btn-editor-save').onclick = () => saveCurrentEditorPage();
-        document.getElementById('editor-textarea').oninput = updateEditorPreview;
-
-        document.getElementById('search-input').oninput = renderSidebar;
-        document.getElementById('sort-select').onchange = renderSidebar;
-        document.getElementById('btn-theme-toggle').onclick = () => {
-          window.location.hash = 'settings';
-          openSettingsPage();
-        };
+        document.getElementById('btn-theme-toggle').onclick = () => openSettingsPage();
         document.getElementById('btn-export-menu').onclick = () => {
           document.getElementById('modal-export-menu').classList.add('active');
         };
         document.getElementById('btn-close-export-modal').onclick = () => {
           document.getElementById('modal-export-menu').classList.remove('active');
         };
+
         document.getElementById('btn-action-save-canonical').onclick = () => saveCanonicalHTMLToFile();
         document.getElementById('btn-action-save-as-handle').onclick = () => saveAsFileHandle();
         document.getElementById('btn-action-export-json').onclick = () => exportJSONBackup();
         document.getElementById('btn-action-export-md').onclick = () => exportMarkdownBundle();
-        document.getElementById('file-import-input').onchange = (e) => {
-          if (e.target.files && e.target.files.length > 0) {
-            handleFileImports(e.target.files);
-            document.getElementById('modal-export-menu').classList.remove('active');
+        document.getElementById('file-import-input').onchange = (e) => handleFileImports(e.target.files);
+
+        document.querySelectorAll('.editor-tab').forEach(tab => {
+          tab.onclick = () => switchEditorTab(tab.dataset.editorTab);
+        });
+
+        document.getElementById('editor-textarea').addEventListener('input', () => updateEditorPreview());
+        document.getElementById('btn-editor-save').onclick = () => saveCurrentEditorPage();
+        document.getElementById('btn-editor-cancel').onclick = () => openPage(activePageId);
+
+        const settingsInputs = [
+          'setting-content-width', 'setting-content-pad-y', 'setting-sidebar-width',
+          'setting-header-height', 'setting-radius', 'setting-title-size'
+        ];
+        settingsInputs.forEach(id => {
+          document.getElementById(id).addEventListener('input', () => {
+            updateSettingsValueLabels();
+            wikiData.settings = readSettingsForm();
+            applyWikiSettings(true);
+          });
+        });
+
+        document.getElementById('btn-settings-save').onclick = () => {
+          wikiData.wiki.title = document.getElementById('setting-wiki-title').value.trim() || 'Markdown Wiki';
+          wikiData.settings = readSettingsForm();
+          applyWikiSettings(false);
+          applyWikiLanguage();
+          markModified(null);
+          document.getElementById('wiki-header-title').textContent = wikiData.wiki.title;
+          document.getElementById('settings-page').classList.remove('active');
+          openPage(activePageId);
+        };
+
+        document.getElementById('btn-settings-cancel').onclick = () => {
+          document.getElementById('settings-page').classList.remove('active');
+          applyWikiSettings(false);
+          openPage(activePageId);
+        };
+
+        document.getElementById('btn-check-update').onclick = async () => {
+          const statusEl = document.getElementById('update-status');
+          statusEl.textContent = wikiTranslate('updateChecking');
+          statusEl.className = 'update-status';
+          try {
+            const repo = document.getElementById('setting-github-repo').value.trim();
+            const match = repo.match(/github\.com\/([^/]+)\/([^/]+)/);
+            if (!match) throw new Error('Invalid repo');
+            const res = await fetch(`https://api.github.com/repos/${match[1]}/${match[2]}/releases/latest`);
+            if (!res.ok) throw new Error('Fetch failed');
+            const data = await res.json();
+            const latest = data.tag_name ? data.tag_name.replace(/^v/i, '') : '1.0.0';
+            const current = wikiData.settings.currentVersion || '1.0.0';
+            if (latest > current) {
+              statusEl.textContent = wikiTranslate('updateAvailable').replace('{version}', latest);
+              statusEl.className = 'update-status warning';
+            } else {
+              statusEl.textContent = wikiTranslate('updateCurrent').replace('{version}', current);
+              statusEl.className = 'update-status success';
+            }
+          } catch {
+            statusEl.textContent = wikiTranslate('updateUnavailable');
+            statusEl.className = 'update-status warning';
           }
         };
 
-        // Settings page buttons
-        document.getElementById('btn-settings-save').onclick = saveSettings;
-        document.getElementById('btn-settings-cancel').onclick = cancelSettings;
-        document.getElementById('btn-check-update').onclick = checkForUpdates;
-
-        // Preview controls on Settings page
-        document.querySelectorAll('#settings-page input, #settings-page select').forEach(el => {
-          el.addEventListener('input', previewSettings);
-          el.addEventListener('change', previewSettings);
-        });
-
-        // Keyboard shortcuts
-        document.addEventListener('keydown', (e) => {
+        window.addEventListener('keydown', (e) => {
           if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') {
             e.preventDefault();
-            const searchInput = document.getElementById('search-input');
-            if (searchInput) searchInput.focus();
+            document.getElementById('search-input').focus();
           } else if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'n') {
             e.preventDefault();
-            createNewPage("New Page");
+            createNewPage();
           } else if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'e') {
             e.preventDefault();
             const page = getPageById(activePageId);
@@ -1808,7 +2093,6 @@ const WikiMarkdown = {
             }
           } else if (e.key === 'Escape') {
             document.querySelectorAll('.modal-overlay').forEach(m => m.classList.remove('active'));
-            document.activeElement.blur();
           }
         });
 
@@ -1825,5 +2109,5 @@ const WikiMarkdown = {
       window.addEventListener('DOMContentLoaded', bootWiki);
     })();
   </script>
-</body>
-</html>
+
+</body></html>
