@@ -69,6 +69,134 @@ Every edit is automatically mirrored to `IndexedDB`. If your browser crashes or 
 
 ---
 
+
+## 🌍 LANGUAGES
+
+Markdown Wiki supports **Unicode text in Markdown content**. You can write pages in different languages, mix languages on the same page, and use Unicode characters in headings, paragraphs, lists, tables, blockquotes, and other supported Markdown elements.
+
+The **wiki interface language** and the **language of your Markdown content** are independent. The interface currently supports **English, Français, Nederlands, and Deutsch**, while Markdown pages can contain text in any Unicode-supported writing system.
+
+### English
+
+> Welcome to Markdown Wiki. This page demonstrates multilingual Markdown content.
+
+### Français
+
+> Bienvenue dans Markdown Wiki. Cette page démontre la prise en charge du contenu Markdown multilingue.
+
+### Nederlands
+
+> Welkom bij Markdown Wiki. Deze pagina toont meertalige Markdown-inhoud.
+
+### Deutsch
+
+> Willkommen bei Markdown Wiki. Diese Seite demonstriert mehrsprachige Markdown-Inhalte.
+
+### Español
+
+> Bienvenido a Markdown Wiki. Esta página demuestra contenido Markdown multilingüe.
+
+### Italiano
+
+> Benvenuto in Markdown Wiki. Questa pagina dimostra contenuti Markdown multilingue.
+
+### Português
+
+> Bem-vindo ao Markdown Wiki. Esta página demonstra conteúdo Markdown multilíngue.
+
+### Polski
+
+> Witamy w Markdown Wiki. Ta strona pokazuje wielojęzyczną zawartość Markdown.
+
+### Русский
+
+> Добро пожаловать в Markdown Wiki. Эта страница демонстрирует многоязычное содержимое Markdown.
+
+### Ελληνικά
+
+> Καλώς ήρθατε στο Markdown Wiki. Αυτή η σελίδα παρουσιάζει περιεχόμενο Markdown σε πολλές γλώσσες.
+
+### العربية
+
+> مرحبًا بك في Markdown Wiki. توضح هذه الصفحة دعم محتوى Markdown متعدد اللغات.
+
+### עברית
+
+> ברוכים הבאים ל-Markdown Wiki. דף זה מדגים תוכן Markdown רב-לשוני.
+
+### हिन्दी
+
+> Markdown Wiki में आपका स्वागत है। यह पृष्ठ बहुभाषी Markdown सामग्री को प्रदर्शित करता है।
+
+### ไทย
+
+> ยินดีต้อนรับสู่ Markdown Wiki หน้านี้แสดงเนื้อหา Markdown หลายภาษา
+
+### 中文
+
+> 欢迎使用 Markdown Wiki。本页面展示多语言 Markdown 内容。
+
+### 日本語
+
+> Markdown Wikiへようこそ。このページでは、多言語のMarkdownコンテンツを紹介します。
+
+### 한국어
+
+> Markdown Wiki에 오신 것을 환영합니다. 이 페이지는 다국어 Markdown 콘텐츠를 보여줍니다.
+
+### Mixed-Language Markdown
+
+Markdown content can also mix languages in a single page:
+
+- **English:** Documentation and notes
+- **Français :** Documentation et notes
+- **Nederlands:** Documentatie en notities
+- **Deutsch:** Dokumentation und Notizen
+- **日本語:** ドキュメントとメモ
+- **中文:** 文档和笔记
+- **한국어:** 문서 및 메모
+- **العربية:** الوثائق والملاحظات
+
+### Multilingual Table
+
+| Language | Example |
+| :--- | :--- |
+| English | Hello |
+| Français | Bonjour |
+| Nederlands | Hallo |
+| Deutsch | Hallo |
+| Español | Hola |
+| Italiano | Ciao |
+| Português | Olá |
+| Polski | Cześć |
+| Русский | Привет |
+| Ελληνικά | Γεια σου |
+| العربية | مرحبًا |
+| עברית | שלום |
+| हिन्दी | नमस्ते |
+| ไทย | สวัสดี |
+| 中文 | 你好 |
+| 日本語 | こんにちは |
+| 한국어 | 안녕하세요 |
+
+### Unicode and Markdown
+
+Unicode characters can be used directly in Markdown content, including:
+
+- Latin characters: `é`, `à`, `ç`, `ñ`, `ø`, `ß`
+- Cyrillic: `Привет`
+- Greek: `Καλημέρα`
+- Arabic: `مرحبا`
+- Hebrew: `שלום`
+- Devanagari: `नमस्ते`
+- Thai: `สวัสดี`
+- Chinese: `你好`
+- Japanese: `こんにちは`
+- Korean: `안녕하세요`
+
+This support is intended for **Markdown content**. It does not automatically translate pages or change the wiki interface language.
+
+---
 ## 🌐 Browser Compatibility Matrix
 
 | Browser | Direct Save (File System Access API) | IndexedDB Recovery (`file://`) | LocalStorage (`file://`) |
