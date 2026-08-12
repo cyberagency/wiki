@@ -1,73 +1,59 @@
----
-title: Getting Started
-tags: [docs]
----
-
 # Getting Started
 
-## 1. Get the file
+> Goal: open, create, save in 2 minutes.
 
-You need `wiki.html` — one file, v1.1.0, schema 4. Copy it anywhere.
+## Step 1 — Open
 
-## 2. Open it
+1. Double-click `wiki_fixed.html` (no server needed, `file://` works)
+2. Wiki loads `wiki-data` from `<script id="wiki-data">`
+3. If a newer IndexedDB snapshot exists, Recovery modal appears → choose `Use Saved Wiki` or `Use Canonical`
 
-Double-click `wiki.html`. No install. Works from `file://` and `http://`.
+**Tags:** `Guide`, `Tutorial`, `Getting Started`
 
-If `file://` blocks features (crypto, clipboard, Web Share), serve locally:
+## Step 2 — Navigate
 
+- Sidebar: filter by tag (e.g. `Guide`), fuzzy search (`Ctrl+K`)
+- Click a page title to open
+- Internal links use `[[id|label]]` syntax, e.g. [Features Overview](features.md)
+- Header logo = go to startup page (configurable in Settings)
+
+## Step 3 — Create a Page
+
+1. Click `New Page` (or `Ctrl+N`)
+2. Title: e.g. `My first note`
+3. Content in Markdown:
+```md
+# My note
+- idea 1
+- idea 2 with $x^2$
 ```
-python -m http.server
-```
+4. Click `Save` (`Ctrl+S`) → `markModified()` → increments `revision`, saves to IndexedDB (key = `origin+pathname+search::wikiId`), footer badge `Unsaved to HTML (Recovery Saved)`
 
-Then open `http://localhost:8000`
+## Step 4 — Save the Canonical File
 
-## 3. Look around
+> IndexedDB is not the file. To persist to disk:
 
-- Top: search with clear × and `Ctrl+K` hint, Theme & Options, Save / Import (includes share actions), + New Page
-- Left: page list, sort Alphabetical / Recently Modified / Recently Created, collapse `Ctrl+B`, search meta count + filters All/Title/Content/Tags when searching, tag cloud with active state
-- Main: toolbar last modified, Print, Edit, Delete (can't delete last page), rendered content, tag badges, clickable task checkboxes
-- Footer: save status In-Sync / Unsaved (Recovery Saved) / Encrypted / Locked, revision `Canonical rev: #N`
-- Share modal: QR canvas white background, drag link draggable
+- Export menu → `Save Canonical HTML` → overwrites file (via File System Access API if allowed, otherwise downloads)
+- Check footer: `Canonical rev` updates, badge becomes `Saved`
 
-## 4. Create your first page
+## Step 5 — Settings
 
-**+ New Page** or `Ctrl+N` / `Cmd+N`.
+- Settings (gear icon) → General: title, startup page, language
+- Appearance: theme system/light/dark, preset
+- Click `Save Options` → `markModified(null)` → recovery
 
-- Title becomes ID: `My Project` → `my-project` (lowercased, non-alphanumeric → `-` via slugify)
-- Collision → `my-project-2`, `-3` via ensureUniqueId()
-- Reserved IDs `settings`, `settings-page`, `editor-container`, `view-mode-container`, `editor`, `wiki-data` become `base-page` then `base-page-2`
-- New page gets tag `draft`, content `# Title\n\nStart typing...`
-- Write Markdown, add tags: type `idea` + Enter or comma, paste comma list
-- Editor has Markdown / Preview tabs (setting) and toolbar bold italic H1-H3 lists quote code link
+See [Customization](themes.md) for details.
 
-## 5. Link pages
+## Essential Shortcuts
 
-Write `[[my-project]]` in any page. Click jumps there. If missing, asks to create. See [links](links.md) — reserved handling important.
+- `Ctrl+K` focus search
+- `Ctrl+N` new page
+- `Ctrl+E` edit
+- `Ctrl+S` save
+- `Esc` close modal
 
-## 6. Search and tags
+Details: [Shortcuts](shortcuts.md)
 
-- `Ctrl+K` or `/` to search. See [search](search.md)
-- `#idea` or `tag:idea` to search tags only
-- Click `#tag` in sidebar to filter, combines with search query. See [tags](tags.md)
+## Next
 
-## 7. Share
-
-- Current page → Share as Markdown with frontmatter, as HTML wrapper, URL base#id, entire wiki HTML
-- Methods: Web Share text/files if canShare, clipboard writeText+fallback, download Blob, email mailto, Gmail compose, QR max 800 chars canvas, drag-drop link, print
-- All NFC normalized UTF-8 safe
-- See [sharing](sharing.md)
-
-## 8. Save — important
-
-Your wiki is the HTML file itself.
-
-- **Chromium:** Save / Import → Save As File... once (showSaveFilePicker), then `Ctrl+S` writes directly fileSystemHandle memory only
-- **Firefox/Safari:** `Ctrl+S` downloads `wiki_YYYY-MM-DD-HHMMSS.html` — replace old file
-
-If you close without saving HTML, next open may show recovery dialog from IndexedDB `PersonalWikiRecoveryDB`. See [saving-and-persistence](saving-and-persistence.md)
-
-## 9. Backup
-
-Save / Import → Export JSON now and then, or copy HTML file.
-
-Next: [user-guide](user-guide.md), [markdown](markdown.md), [sharing](sharing.md), [saving-and-persistence](saving-and-persistence.md)
+Read [Features Overview](features.md) then [Markdown](markdown.md).

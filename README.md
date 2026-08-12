@@ -1,84 +1,107 @@
-# 📚 Markdown Wiki
+# Wiki — README
 
-> A portable, offline-first, single-file Markdown wiki for your browser. Zero servers, zero databases, zero installation required.
+> **Single-file, offline-first, encrypted, extensible Markdown Wiki** — everything lives in one HTML file (`wiki_fixed.html`), zero backend, zero install.
 
-`wiki.html` is a complete knowledge base compiled into one HTML file. The app, styling, syntax highlighting, and your content travel together — open it from `file://` or `http://` and it just works.
+This README is the entry point to the full documentation. The documentation itself is stored as wiki pages to demonstrate the engine.
+
+## Quick Links
+
+- [Getting Started](markdown/getting-started.md) — open, create, save in 30s
+- [Features Overview](markdown/features.md) — exhaustive feature list
+- [Use Cases](markdown/use-cases.md) — 30+ real scenarios with justification
+
+---
+
+## What is it?
+
+- **One file = one wiki**: `<!DOCTYPE html>` + CSS + JS + JSON in `<script id="wiki-data">`
+- **Offline-first**: works as `file://`, no server, no tracking, CSP `default-src 'self' blob: data:`
+- **Markdown native** with live preview, toolbar, Mermaid, KaTeX, Prism.js
+- **Tags, fuzzy search, graph view, Story River, history diff/restore, shortcuts**
+- **Client-side encryption**: AES-GCM + PBKDF2 + DEK wrapping (full / readonly passwords)
+- **Recovery**: IndexedDB `PersonalWikiRecoveryDB` auto-save, recovery modal on reload
+- **Import/Export**: canonical HTML, readonly HTML, JSON backup, Markdown bundle, MD import with frontmatter
+- **AI Assistant**: builds a prompt (header + content + footer) and copies to clipboard for external agents
+- **Share**: copy text/md/html/link, download txt/md/html/wiki, email, print, QR code
+
+---
+
+## Documentation Map (filter by tag `Guide`)
+
+| Page | Description | Tags |
+|------|-------------|------|
+| [Getting Started](markdown/getting-started.md) | Install, open, first page | `Guide`, `Tutorial` |
+| [Features Overview](markdown/features.md) | Complete engine features | `Guide`, `Features` |
+| [Markdown](markdown/markdown.md) | Full Markdown demo | `Guide`, `Markdown` |
+| [Mermaid Diagrams](markdown/mermaid.md) | Flowcharts, sequence, gantt | `Guide`, `Mermaid` |
+| [LaTeX Math](markdown/latex-math.md) | KaTeX inline and block | `Guide`, `LaTeX` |
+| [Tags & Organization](markdown/tags.md) | Using tags to organize | `Guide`, `Tutorial` |
+| [Search & Filtering](markdown/search.md) | Fuzzy, highlight, tag filter | `Guide` |
+| [Graph & Navigation](markdown/graph-navigation.md) | Graph view, Story River, sidebar | `Guide` |
+| [History & Versions](markdown/history-versions.md) | Diff, restore, limits | `Guide` |
+| [Encryption & Security](markdown/encryption.md) | Encryption, passwords, CSP | `Guide`, `Security` |
+| [Import / Export / Save](markdown/import-export.md) | Canonical, readonly, JSON, MD | `Guide` |
+| [Themes & Customization](markdown/themes.md) | Colors, typography, layout | `Guide` |
+| [AI Assistant](markdown/ai-assistant.md) | How the AI brief works | `Guide`, `AI` |
+| [Shortcuts](markdown/shortcuts.md) | Keyboard shortcuts | `Guide` |
+| [Offline & Recovery](markdown/offline-recovery.md) | IndexedDB, file://, recovery modal | `Guide`, `Advanced` |
+| [Architecture](markdown/architecture.md) | How single-file works | `Guide`, `Advanced` |
+| [Use Cases](markdown/use-cases.md) | 30+ use cases explained | `Guide`, `Use Cases` |
+| [FAQ](markdown/faq.md) | Troubleshooting | `Guide` |
+
+> Tip: Click tag `Guide` in the sidebar to see only documentation.
+
+---
+
+## Live Capability Demo (inside this README)
+
+### Markdown
+
+**Bold**, *italic*, ~~strikethrough~~, `inline code`, [external link](https://github.com), [internal wiki link](markdown/markdown.md).
+
+> Blockquote with **formatting**.
+
+- Bulleted list
+  - Nested
+  - [x] done task
+  - [ ] todo
+
+1. Ordered list
+2. Second item
+
+| Column A | Column B |
+|----------|----------|
+| 1 | 2 |
+
+```js
+// code block with Prism highlighting
+function hello(){ console.log("wiki"); }
+```
+
+### Mermaid (see [dedicated page](markdown/mermaid.md))
+
+```mermaid
+graph TD
+  A[wiki_fixed.html] --> B{Encrypted?}
+  B -->|Yes| C[Lock Screen]
+  B -->|No| D[IndexedDB Recovery Check]
+  D --> E[Render Page]
+```
+
+### LaTeX (see [dedicated page](markdown/latex-math.md))
+
+Inline: $E=mc^2$, display:
+
+$$\sum_{i=1}^{n} i = \frac{n(n+1)}{2}$$
+
+---
 
 ## Why this wiki?
 
-> **The HTML file is the wiki.**
+See [Use Cases](markdown/use-cases.md) — from course notes to encrypted team knowledge base, portfolio, Zettelkasten, offline product docs, etc. Each case is justified by a specific engine feature.
 
-Inside `wiki.html` sits a JSON store with all your pages. Your browser keeps an IndexedDB recovery copy as a safety net, but the file is the source of truth — copy it to a USB stick, sync it in Dropbox/Nextcloud, or email it anywhere.
+## Get Started in 30 Seconds
 
-- One file, everything bundled
-- Offline-first, no CDN
-- Works from `file://` or `http://`
-- GitHub-Flavored Markdown, no tracking
+See [Getting Started](markdown/getting-started.md) for step-by-step.
 
-## Features at a glance
-
-- **Portable Wiki** — one self-contained file you can copy anywhere.
-- **Markdown** — live preview, toolbar, custom parser. See [markdown](markdown/markdown.md).
-- **Code & Highlighting** — 30+ languages offline, Prism bundled, copy button. See [code-blocks](markdown/code-blocks.md).
-- **Search** — titles, content, tags, ranking, snippets, highlights, `All/Title/Content/Tags` filters, `#tag` and `tag:` syntax, `Ctrl+K`. See [search](markdown/search.md).
-- **Tags** — chips, autocomplete, tag cloud with active state. See [tags](markdown/tags.md).
-- **Internal Links** — `[[page-id]]` connects pages, reserved IDs handled. See [links](markdown/links.md).
-- **Sharing** — Web Share API, clipboard, download, email, Gmail, QR code (≤800 chars), drag-and-drop, print. See [sharing](markdown/sharing.md).
-- **Save & Recovery** — the HTML file is truth; IndexedDB (`PersonalWikiRecoveryDB`) is the safety net. See [saving-and-persistence](markdown/saving-and-persistence.md).
-- **Optional Encryption** — PBKDF2 600k + AES-GCM; encrypts page text only (titles/tags stay visible). See [encryption](markdown/encryption.md).
-- **Theming** — 12 presets across 8 families (Classic, GitHub, Paper, Solarized, Soft Blue, Ayu, Dracula, Nord, Midnight) plus full color/button/layout customization with live preview. See [themes](markdown/themes.md) and [settings-page-2](markdown/settings-page-2.md).
-- **Printing** — clean print of the current page, or the whole wiki. See [printing](markdown/printing.md).
-
-## Quick start
-
-1. Open `wiki.html` (double-click).
-2. `+ New Page` or `Ctrl+N`.
-3. Write Markdown, add tags.
-4. Save (`Ctrl+S`).
-5. Copy `wiki.html` wherever you need it.
-
-New here? See [getting-started](markdown/getting-started.md). Everyday use? See [user-guide](markdown/user-guide.md).
-
-## How the single file works
-
-```
-wiki.html
- ├── App & interface
- ├── Markdown renderer (WikiMarkdown)
- ├── Syntax highlighting (Prism, offline, 30+ langs)
- ├── Sharing system (ShareSystem)
- ├── Theme registry (12 presets)
- └── Your content (JSON inside the file)
-```
-
-The HTML file is portable. IndexedDB is just a safety net — it doesn't travel. To back up or move your wiki, copy the HTML file.
-
-## Offline & portability
-
-- Core works offline, no CDN.
-- No server needed.
-- Update check requires internet (`api.github.com`).
-- Direct save best in Chromium (File System Access API); Firefox/Safari use a download fallback.
-- Sharing: download + clipboard always offline; Web Share/email/Gmail need the OS.
-
-More: [browser-compatibility](markdown/browser-compatibility.md)
-
-## Security in one paragraph
-
-Optional encryption uses browser Web Crypto — PBKDF2 600k SHA-256 + AES-GCM — and encrypts only page text; titles, tags, and IDs stay readable. The password is never stored, only a verification token. Great for a USB stick, not a replacement for full-disk encryption.
-
-Details: [encryption](markdown/encryption.md) and [security](markdown/security.md)
-
-## Keyboard shortcuts
-
-`Ctrl+K` search · `Ctrl+N` new page · `Ctrl+E` edit · `Ctrl+S` save · `Ctrl+B` bold/sidebar · `Ctrl+P` print. Full table: [keyboard-shortcuts](markdown/keyboard-shortcuts.md)
-
-## Documentation
-
-All docs live in the `markdown/` folder: [getting-started](markdown/getting-started.md), [user-guide](markdown/user-guide.md), [markdown](markdown/markdown.md), [code-blocks](markdown/code-blocks.md), [search](markdown/search.md), [tags](markdown/tags.md), [links](markdown/links.md), [sharing](markdown/sharing.md), [settings-page-2](markdown/settings-page-2.md), [themes](markdown/themes.md), [saving-and-persistence](markdown/saving-and-persistence.md), [import-export](markdown/import-export.md), [encryption](markdown/encryption.md), [printing](markdown/printing.md), [keyboard-shortcuts](markdown/keyboard-shortcuts.md), [architecture](markdown/architecture.md), [security](markdown/security.md), [browser-compatibility](markdown/browser-compatibility.md), [development](markdown/development.md), [todo](markdown/todo.md), [limitations](markdown/limitations.md).
-
-## License
-
-MIT. See `LICENSE` in the repository.
-
-*Version 1.1.0 — schema 4.*
+*Version 1.2.0 — schema 5.*

@@ -1,61 +1,38 @@
----
-title: Tags
-tags: [docs]
----
+# Tags & Organization
 
-# Tags
+> Each page has `tags[]`. For documentation we use `Guide`, `Tutorial`, `Features`, etc.
 
-Tags are strings per page array page.tags[] persisted canonical JSON and frontmatter.
+## Create / Edit Tags
 
-## Creating
+1. Edit page → Tags field (bottom)
+2. Type `Guide, Tutorial` → comma separated
+3. Autocomplete: `initTagAutocompleteListeners()` suggests existing tags
+4. Save → `commitPageChange(page)` → `buildSearchIndex()`
 
-In editor chip input under title editor-tags-wrapper:
+## Filtering
 
-- Type `docs` + Enter or comma → adds chip deduplicates case-insensitively
-- Paste `idea, todo, work` → splits by comma adds three
-- Duplicates ignored case-insensitively Docs vs docs
-- Internal array currentEditorTags
+- Sidebar → Tags section → click `Guide` → shows only 19 doc pages
+- Combined with search: type `mermaid` + filter `Guide` → finds only [Mermaid Diagrams](mermaid.md)
+- URL hash: `#tag=Guide` (depending on implementation)
 
-## Removing
+## Best Practices
 
-- Click × on chip
-- Empty input + Backspace → removes last tag
+- **Guide**: all documentation you are reading
+- **Features**: pages describing an engine feature
+- **Tutorial**: step-by-step
+- **Security**, **Advanced**, **Use Cases**: sub-categories
 
-## Autocomplete
+Example of this page: tags `Guide`, `Tutorial`, `Tags`
 
-Remembers all tags ever used across pages getAllTags() sorted alphabetically.
+## Internal Links and Tags
 
-- Typing suggests existing tags: starts-with first then contains max 15
-- If ≤20 total tags shows up to 10 even when empty input
-- Arrows ArrowDown/ArrowUp to move Enter to add highlighted Esc to close
-- Dropdown #tag-autocomplete
+Use `[[id|label]]` to link: [Search](search.md) + tag filter `Guide` = focused navigation.
 
-## Imported pages
+## Step-by-Step: Organize Your Personal Wiki
 
-Markdown files imported without frontmatter tags: automatically get tag imported. Frontmatter tags: bracket list [a, b] or comma list a, b used when present. See [import-export](import-export.md).
+1. Create `project-x` with tags `Project, Personal`
+2. Create `project-x-notes` with same tags
+3. Sidebar → filter `Project` → see your project grouped
+4. Export MD bundle → filter by tag via `exportMode`
 
-New pages via + New Page get draft.
-
-## Cloud and filtering
-
-Sidebar cloud shows all tags as #tag badges with count.
-
-- Click tag → filters list to pages with tag activeTagFilter active state styled
-- Click again → clears filter
-- Combines with search query search respects active tag filter
-- Default tag filter setting None or #tag applies on load setting-default-tag-filter
-
-## Where tags show
-
-- Editor: chips with remove ×
-- View: badges under title tag-badge
-- Search results: small badges search-result-tags
-- Sidebar: cloud #tag
-
-Use for status draft done topics security type meeting.
-
-## Search integration
-
-#security or tag:security in search input filters tags only. See [search](search.md).
-
-Next: [links](links.md), [getting-started](getting-started.md), [search](search.md)
+See [Search](search.md) for combined search.

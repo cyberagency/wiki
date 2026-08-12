@@ -1,5 +1,16 @@
 # Changelog
 
+## [1.2.0] - 2026-08-12
+
+### Added
+- **New documentation set**: 19 wiki pages covering every engine feature (getting started, features, markdown, mermaid, LaTeX, tags, search, graph & navigation, history, encryption, import/export, themes, AI assistant, shortcuts, offline/recovery, architecture, use cases, FAQ), published as `README.md` + `markdown/`. *Justification: replaces the v1.1.0 docs with the current exhaustive Guide set exported from the wiki.*
+- **`themes.json` shipped**: 100 external theme presets (light/dark, 8 families) served from repo root at `./themes.json`. *Justification: the wiki fetches external themes over http/https when present, expanding the built-in registry.*
+
+### Changed
+- **Data schema v5**: `wiki.html` updated to schema 5. *Justification: publish the latest wiki content as v1.2.0.*
+- **Doc links converted for GitHub**: wiki `[[id|label]]` links rewritten to relative Markdown links (`markdown/*.md`, `../README.md`). *Justification: internal wiki syntax does not resolve on GitHub.*
+- **`markdown/` folder normalized to kebab-case filenames**. *Decision: cleaner GitHub URLs, matching the v1.1.0 release convention.*
+
 ## [1.1.0] - 2026-08-06
 
 ### Added
