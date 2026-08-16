@@ -1,5 +1,20 @@
 # Changelog
 
+## [referentiel-mathematique-v1.0.0] - 2026-08-16
+
+### Added
+- **New variant "Referentiel mathematique"**: full math revision wiki for Fédération Wallonie-Bruxelles secondary education, published as a variant on branch `variant/referentiel-mathematique` (tag `referentiel-mathematique-v1.0.0`), forked from the `1.2.0` engine release. *Justification: the FWB math content is a distinct content set from the base engine wiki; variant tags isolate it from `main` so future engine releases never overwrite it.*
+- **99 FWB pages published**: 98 lesson/reference pages in `markdown/` plus `README.md` (home page), replacing the base engine documentation set. *Justification: GitHub's markdown renderer cannot resolve wiki-internal `[[id|label]]` links.*
+- **Frontmatter stripped** from all pages. *Justification: `created`/`modified`/`id` are wiki-internal metadata with no meaning in a static GitHub repo.*
+
+### Changed
+- **`wiki.html` replaced** with the FWB variant export (schema v5). *Justification: the branch must ship the variant's own wiki content.*
+- **Doc links converted for GitHub**: `[[id|label]]` → `[label](id.md)` (pages), `[label](markdown/id.md)` (README), `[[home|…]]` → `[label](../README.md)`. *Justification: internal wiki syntax does not resolve on GitHub.*
+
+### Notes
+- `referenciel_markdown_bundle.zip` export artifact excluded from publication.
+- Same wikiId as base 1.2.0 — change in-app if both wikis will be opened from the same origin/path.
+
 ## [1.2.0] - 2026-08-12
 
 ### Added

@@ -1,107 +1,44 @@
-# Wiki — README
+# Référentiel Mathématiques FWB — Accueil
 
-> **Single-file, offline-first, encrypted, extensible Markdown Wiki** — everything lives in one HTML file (`wiki_fixed.html`), zero backend, zero install.
+## Objectif
 
-This README is the entry point to the full documentation. The documentation itself is stored as wiki pages to demonstrate the engine.
+Wiki de révision des mathématiques de l’enseignement secondaire en Fédération Wallonie-Bruxelles (FWB), articulé avec le Référentiel de mathématiques du Tronc commun pour P1–S3 et avec des programmes d’orientation pour les années ultérieures.
 
-## Quick Links
+## Par année
 
-- [Getting Started](markdown/getting-started.md) — open, create, save in 30s
-- [Features Overview](markdown/features.md) — exhaustive feature list
-- [Use Cases](markdown/use-cases.md) — 30+ real scenarios with justification
+- [1re secondaire](markdown/year-1-overview.md)
+- [2e secondaire](markdown/year-2-overview.md)
+- [3e secondaire](markdown/year-3-overview.md)
+- [4e secondaire](markdown/year-4-overview.md)
+- [5e secondaire](markdown/year-5-overview.md)
+- [6e secondaire](markdown/year-6-overview.md)
 
----
+## Contenu
 
-## What is it?
+Les 86 leçons couvrent :
 
-- **One file = one wiki**: `<!DOCTYPE html>` + CSS + JS + JSON in `<script id="wiki-data">`
-- **Offline-first**: works as `file://`, no server, no tracking, CSP `default-src 'self' blob: data:`
-- **Markdown native** with live preview, toolbar, Mermaid, KaTeX, Prism.js
-- **Tags, fuzzy search, graph view, Story River, history diff/restore, shortcuts**
-- **Client-side encryption**: AES-GCM + PBKDF2 + DEK wrapping (full / readonly passwords)
-- **Recovery**: IndexedDB `PersonalWikiRecoveryDB` auto-save, recovery modal on reload
-- **Import/Export**: canonical HTML, readonly HTML, JSON backup, Markdown bundle, MD import with frontmatter
-- **AI Assistant**: builds a prompt (header + content + footer) and copies to clipboard for external agents
-- **Share**: copy text/md/html/link, download txt/md/html/wiki, email, print, QR code
+- **Grandeurs et relations** (1re-2e) : proportionnalité, transformations, aires et volumes ;
+- **Géométrie** : triangles, quadrilatères, théorème de Thalès, de Pythagore, trigonométrie ;
+- **Fonctions et analyse** : fonctions de référence, limites, dérivées, intégrales ;
+- **Suites et statistiques** : suites arithmétiques et géométriques, statistique à deux variables ;
+- **Probabilités** : probabilités conditionnelles, loi binomiale, loi normale.
 
----
+Chaque leçon vise un format structuré : objectif d'apprentissage, prérequis, définition, méthode, exemples chiffrés vérifiés, erreurs fréquentes, à retenir, référentiel officiel et ressources complémentaires.
 
-## Documentation Map (filter by tag `Guide`)
+## Pages d'aide
 
-| Page | Description | Tags |
-|------|-------------|------|
-| [Getting Started](markdown/getting-started.md) | Install, open, first page | `Guide`, `Tutorial` |
-| [Features Overview](markdown/features.md) | Complete engine features | `Guide`, `Features` |
-| [Markdown](markdown/markdown.md) | Full Markdown demo | `Guide`, `Markdown` |
-| [Mermaid Diagrams](markdown/mermaid.md) | Flowcharts, sequence, gantt | `Guide`, `Mermaid` |
-| [LaTeX Math](markdown/latex-math.md) | KaTeX inline and block | `Guide`, `LaTeX` |
-| [Tags & Organization](markdown/tags.md) | Using tags to organize | `Guide`, `Tutorial` |
-| [Search & Filtering](markdown/search.md) | Fuzzy, highlight, tag filter | `Guide` |
-| [Graph & Navigation](markdown/graph-navigation.md) | Graph view, Story River, sidebar | `Guide` |
-| [History & Versions](markdown/history-versions.md) | Diff, restore, limits | `Guide` |
-| [Encryption & Security](markdown/encryption.md) | Encryption, passwords, CSP | `Guide`, `Security` |
-| [Import / Export / Save](markdown/import-export.md) | Canonical, readonly, JSON, MD | `Guide` |
-| [Themes & Customization](markdown/themes.md) | Colors, typography, layout | `Guide` |
-| [AI Assistant](markdown/ai-assistant.md) | How the AI brief works | `Guide`, `AI` |
-| [Shortcuts](markdown/shortcuts.md) | Keyboard shortcuts | `Guide` |
-| [Offline & Recovery](markdown/offline-recovery.md) | IndexedDB, file://, recovery modal | `Guide`, `Advanced` |
-| [Architecture](markdown/architecture.md) | How single-file works | `Guide`, `Advanced` |
-| [Use Cases](markdown/use-cases.md) | 30+ use cases explained | `Guide`, `Use Cases` |
-| [FAQ](markdown/faq.md) | Troubleshooting | `Guide` |
+- [Glossaire](markdown/glossaire.md) : définitions des termes mathématiques par domaine.
+- [Table des notations et symboles](markdown/notations.md) : signification des notations utilisées.
+- [Formulaire de mathématiques](markdown/formulaire.md) : formules essentielles par domaine.
+- [Index des théorèmes](markdown/index-theoremes.md) : théorèmes nommés et propriétés clés.
 
-> Tip: Click tag `Guide` in the sidebar to see only documentation.
+## Retour
 
----
+[Ressources globales](markdown/resources.md)
 
-## Live Capability Demo (inside this README)
+## Statut curriculaire
 
-### Markdown
-
-**Bold**, *italic*, ~~strikethrough~~, `inline code`, [external link](https://github.com), [internal wiki link](markdown/markdown.md).
-
-> Blockquote with **formatting**.
-
-- Bulleted list
-  - Nested
-  - [x] done task
-  - [ ] todo
-
-1. Ordered list
-2. Second item
-
-| Column A | Column B |
-|----------|----------|
-| 1 | 2 |
-
-```js
-// code block with Prism highlighting
-function hello(){ console.log("wiki"); }
-```
-
-### Mermaid (see [dedicated page](markdown/mermaid.md))
-
-```mermaid
-graph TD
-  A[wiki_fixed.html] --> B{Encrypted?}
-  B -->|Yes| C[Lock Screen]
-  B -->|No| D[IndexedDB Recovery Check]
-  D --> E[Render Page]
-```
-
-### LaTeX (see [dedicated page](markdown/latex-math.md))
-
-Inline: $E=mc^2$, display:
-
-$$\sum_{i=1}^{n} i = \frac{n(n+1)}{2}$$
-
----
-
-## Why this wiki?
-
-See [Use Cases](markdown/use-cases.md) — from course notes to encrypted team knowledge base, portfolio, Zettelkasten, offline product docs, etc. Each case is justified by a specific engine feature.
-
-## Get Started in 30 Seconds
-
-See [Getting Started](markdown/getting-started.md) for step-by-step.
-
-*Version 1.2.0 — schema 5.*
+- **1re secondaire :** le nouveau référentiel de mathématiques du Tronc commun s’applique à compter de la rentrée 2026-2027.
+- **2e secondaire :** déploiement à compter de la rentrée 2027-2028.
+- **3e secondaire :** déploiement à compter de la rentrée 2028-2029.
+- **4e à 6e secondaire :** contenus organisés ici à partir de programmes/orientations ; ils ne doivent pas être présentés comme faisant partie du référentiel du Tronc commun.
