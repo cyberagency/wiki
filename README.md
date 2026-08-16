@@ -104,4 +104,4 @@ See [Use Cases](markdown/use-cases.md) — from course notes to encrypted team k
 
 See [Getting Started](markdown/getting-started.md) for step-by-step.
 
-*Version 1.2.0 — schema 5.*
+*Version 1.3.1 — schema 5.*

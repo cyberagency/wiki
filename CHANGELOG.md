@@ -1,5 +1,19 @@
 # Changelog
 
+## [1.3.1] - 2026-08-16
+
+### Added
+- **Favorites**: star pages from the header/sidebar and sort the sidebar by `Favorites` via a new `FavoritesManager`; the option auto-appears/disappears based on starred pages. *Justification: quick access to the most-used pages without tags or search.*
+- **Publish Online**: publish the current page or the entire wiki to a GitHub repository through the API (repo/branch/token, public URL, preview, encrypted/unsaved warnings). *Justification: one-click static hosting of the wiki without leaving the app.*
+- **Import Old Wiki — Full Restore**: import pages including tags, custom fields, and settings from a previous wiki file (`.html`/`.json`). *Justification: previously tags/custom fields were dropped on old-wiki import.*
+- **`Soft Blue` theme preset** shipped as the new default with a refreshed palette (accent `#3b82f6`, light background `#f8fbff`). *Justification: default appearance update accompanying the v1.3.1 visual refresh.*
+- **i18n strings** for the new features (Favorites, Soft Blue, Publish Online) across en/fr/nl/de. *Justification: keep the 4-locale UI complete.*
+
+### Changed
+- **`wiki.html` updated to v1.3.1** (schema 5, revision 23): new Favorites + Publish Online + Old Wiki Import features, updated settings (`themePreset: soft-blue`, `defaultTagFilter: Documentation`, `customFieldDefs`), and a final `safe-final` wrapper. *Justification: publish the latest canonical wiki as v1.3.1.*
+- **Doc links re-exported for GitHub**: wiki `[[id|label]]` links rewritten to relative Markdown links (`markdown/*.md`, `../README.md`), unchanged in content from v1.2.0. *Justification: internal wiki syntax does not resolve on GitHub; page content itself is unchanged.*
+- **README footer bumped** to `*Version 1.3.1 — schema 5.*`. *Justification: reflect the released version in the documentation entry point.*
+
 ## [1.2.0] - 2026-08-12
 
 ### Added
